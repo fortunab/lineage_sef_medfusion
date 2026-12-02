@@ -158,7 +158,3 @@ SIPaKMeD: [original University of Ioannina release](https://www.cse.uoi.gr/~mari
 The provider permits experimental use with citation to Plissiti et al.,
 ICIP 2018, pp. 3144-3148, DOI 10.1109/ICIP.2018.8451588. No additional
 dataset license is granted here.
-
-Code is MIT licensed. Manuscript rights belong to its authors. Springer
-templates and third-party data retain their respective notices and terms.
-This package does not create a remote repository or submit a paper.
