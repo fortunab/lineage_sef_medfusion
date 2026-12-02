@@ -1,0 +1,15 @@
+\section{Introduction}
+\label{sec:introduction}
+Reviewing an image prediction requires its input, checkpoint, and calibration. These dependencies can be lost when outputs move between inference code, monitoring services, and exported records. A well-formed record may name the wrong checkpoint; an unflagged event may disappear without changing the flag count. Detecting either problem requires evidence beyond the remaining record's fields.
+
+We study this distinction in SeF-MedFusion, using recorded histology and cytology predictions as an audit workload. We compare four configurations through the records they reject, the evidence behind each finding, and the cost of obtaining it. Our objectives are:
+
+\begin{samepage}
+\begin{enumerate}
+\item \textbf{Diagnose export inconsistencies.} Test event loss, incorrect bindings, inconsistent decisions, altered bytes, and contradictory split assertions.
+\item \textbf{Compare JSON and RDF under equal evidence.} Measure coverage and execution cost for local checks and full audit contracts.
+\item \textbf{Examine the audit's trust boundary.} Use coherent evidence rewrites and failed prediction monitoring to distinguish consistency, authenticity, and prediction correctness.
+\end{enumerate}
+\end{samepage}
+
+The workload uses public colorectal tissue tiles and cropped cervical cells. Controlled interventions measure the stated contract's coverage; they do not estimate the prevalence or detection rate of clinical incidents.

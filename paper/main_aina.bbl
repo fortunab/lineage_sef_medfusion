@@ -1,0 +1,90 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+
+\bibitem{carlini2017}
+Carlini, N., Wagner, D.: Adversarial examples are not easily detected:
+  Bypassing ten detection methods. In: Proceedings of the 10th ACM Workshop on
+  Artificial Intelligence and Security. pp. 3--14 (2017)
+
+\bibitem{provconstraints2013}
+Cheney, J., Missier, P., Moreau, L., De~Nies, T.: Constraints of the {PROV}
+  data model. W3c recommendation, World Wide Web Consortium (2013),
+  \url{https://www.w3.org/TR/prov-constraints/}
+
+\bibitem{rdf2014}
+Cyganiak, R., Wood, D., Lanthaler, M.: {RDF} 1.1 concepts and abstract syntax.
+  W3c recommendation, World Wide Web Consortium (2014),
+  \url{https://www.w3.org/TR/rdf11-concepts/}
+
+\bibitem{guo2017}
+Guo, C., Pleiss, G., Sun, Y., Weinberger, K.Q.: On calibration of modern neural
+  networks. In: Proceedings of the 34th International Conference on Machine
+  Learning. Proceedings of Machine Learning Research, vol.~70, pp. 1321--1330
+  (2017), \url{https://proceedings.mlr.press/v70/guo17a.html}
+
+\bibitem{sparql2013}
+Harris, S., Seaborne, A.: {SPARQL} 1.1 query language. W3c recommendation,
+  World Wide Web Consortium (2013), \url{https://www.w3.org/TR/sparql11-query/}
+
+\bibitem{hendrycks2017}
+Hendrycks, D., Gimpel, K.: A baseline for detecting misclassified and
+  out-of-distribution examples in neural networks. In: International Conference
+  on Learning Representations (2017), \url{https://arxiv.org/abs/1610.02136}
+
+\bibitem{kather2016}
+Kather, J.N., Weis, C.A., Bianconi, F., Melchers, S.M., Schad, L.R., Gaiser,
+  T., Marx, A., Z{\"o}llner, F.G.: Multi-class texture analysis in colorectal
+  cancer histology. Scientific Reports  6,  27988 (2016)
+
+\bibitem{katherdata2016}
+Kather, J.N., Z{\"o}llner, F.G., Bianconi, F., et~al.: Collection of textures
+  in colorectal cancer histology (2016)
+
+\bibitem{khan2019}
+Khan, F.Z., Soiland-Reyes, S., Sinnott, R.O., Lonie, A., Goble, C., Crusoe,
+  M.R.: Sharing interoperable workflow provenance: A review of best practices
+  and their practical application in {CWLProv}. GigaScience  8(11),  giz095
+  (2019)
+
+\bibitem{shacl2017}
+Knublauch, H., Kontokostas, D.: Shapes constraint language ({SHACL}). W3c
+  recommendation, World Wide Web Consortium (2017),
+  \url{https://www.w3.org/TR/shacl/}
+
+\bibitem{prov2013}
+Lebo, T., Sahoo, S., McGuinness, D.: {PROV-O}: The {PROV} ontology. W3c
+  recommendation, World Wide Web Consortium (2013),
+  \url{https://www.w3.org/TR/prov-o/}
+
+\bibitem{leo2024}
+Leo, S., Crusoe, M.R., Rodr{\'i}guez-Navas, L., Sirvent, R., Kanitz, A.,
+  De~Geest, P., et~al.: Recording provenance of workflow runs with {RO-Crate}.
+  PLOS ONE  19(9),  e0309210 (2024)
+
+\bibitem{madry2018}
+Madry, A., Makelov, A., Schmidt, L., Tsipras, D., Vladu, A.: Towards deep
+  learning models resistant to adversarial attacks. In: International
+  Conference on Learning Representations (2018),
+  \url{https://arxiv.org/abs/1706.06083}
+
+\bibitem{plissiti2018}
+Plissiti, M.E., Dimitrakopoulos, P., Sfikas, G., Nikou, C., Krikoni, O.,
+  Charchanti, A.: {SIPaKMeD}: A new dataset for feature and image based
+  classification of normal and pathological cervical cells in pap smear images.
+  In: 2018 25th IEEE International Conference on Image Processing (ICIP). pp.
+  3144--3148 (2018)
+
+\bibitem{schelter2024}
+Schelter, S., Guha, S., Grafberger, S.: Automated provenance-based screening of
+  {ML} data preparation pipelines. Datenbank-Spektrum  24,  187--196 (2024)
+
+\bibitem{schlegel2025}
+Schlegel, M., Sattler, K.U.: Capturing end-to-end provenance for machine
+  learning pipelines. Information Systems  132,  102495 (2025)
+
+\bibitem{mlmd}
+{TensorFlow}: {ML Metadata}, \url{https://www.tensorflow.org/tfx/guide/mlmd},
+  accessed 2 December 2026
+
+\end{thebibliography}

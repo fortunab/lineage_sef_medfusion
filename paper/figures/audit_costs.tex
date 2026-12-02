@@ -1,0 +1,33 @@
+% Medians from measured repetitions; all coordinate tables are supplied.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\begin{axis}[sef axis,anchor=south west,at={(1.35cm,1.35cm)},width=4.5cm,height=3.55cm,xmode=log,ymode=log,xlabel={Prediction records},ylabel={Time (ms)},xmin=28,xmax=2300.0,xtick={32,128,512,2000},xticklabels={32,128,512,2000}]
+\addplot[sefBlue,mark=*,solid,mark size=1.5pt,line width=0.8pt] table[x=records,y=median_ms] {figures/data/kather2016_audit_cost_L.dat};
+\addplot[sefOrange,mark=square*,dashed,mark size=1.5pt,line width=0.8pt] table[x=records,y=median_ms] {figures/data/kather2016_audit_cost_S.dat};
+\addplot[sefGreen,mark=triangle*,densely dotted,mark size=1.5pt,line width=0.8pt] table[x=records,y=median_ms] {figures/data/kather2016_audit_cost_J.dat};
+\addplot[sefPurple,mark=diamond*,dashdotted,mark size=1.5pt,line width=0.8pt] table[x=records,y=median_ms] {figures/data/kather2016_audit_cost_R.dat};
+\end{axis}
+\begin{axis}[sef axis,anchor=south west,at={(7.45cm,1.35cm)},width=4.5cm,height=3.55cm,xmode=log,ymode=log,xlabel={Prediction records},ylabel={Time (ms)},xmin=28,xmax=1980.3,xtick={32,128,512,1722},xticklabels={32,128,512,1722}]
+\addplot[sefBlue,mark=*,solid,mark size=1.5pt,line width=0.8pt] table[x=records,y=median_ms] {figures/data/sipakmed_audit_cost_L.dat};
+\addplot[sefOrange,mark=square*,dashed,mark size=1.5pt,line width=0.8pt] table[x=records,y=median_ms] {figures/data/sipakmed_audit_cost_S.dat};
+\addplot[sefGreen,mark=triangle*,densely dotted,mark size=1.5pt,line width=0.8pt] table[x=records,y=median_ms] {figures/data/sipakmed_audit_cost_J.dat};
+\addplot[sefPurple,mark=diamond*,dashdotted,mark size=1.5pt,line width=0.8pt] table[x=records,y=median_ms] {figures/data/sipakmed_audit_cost_R.dat};
+\end{axis}
+\node[anchor=south,font=\fontsize{9.4}{11}\selectfont] at (3.6,5.15) {Kather 2016};
+\node[anchor=south,font=\fontsize{9.4}{11}\selectfont] at (9.7,5.15) {SIPaKMeD};
+\begin{scope}
+\draw[sefBlue,mark=*,solid,line width=0.8pt] (4.025,0.16) -- (4.525,0.16);
+\path plot[mark=*,mark size=1.5pt,mark options={draw=sefBlue,fill=sefBlue}] coordinates {(4.275,0.16)};
+\node[anchor=west,font=\fontsize{6.5}{7.5}\selectfont] at (4.595,0.16) {L};
+\draw[sefOrange,mark=square*,dashed,line width=0.8pt] (5.175,0.16) -- (5.675,0.16);
+\path plot[mark=square*,mark size=1.5pt,mark options={draw=sefOrange,fill=sefOrange}] coordinates {(5.425,0.16)};
+\node[anchor=west,font=\fontsize{6.5}{7.5}\selectfont] at (5.745,0.16) {S};
+\draw[sefGreen,mark=triangle*,densely dotted,line width=0.8pt] (6.325,0.16) -- (6.825,0.16);
+\path plot[mark=triangle*,mark size=1.5pt,mark options={draw=sefGreen,fill=sefGreen}] coordinates {(6.575,0.16)};
+\node[anchor=west,font=\fontsize{6.5}{7.5}\selectfont] at (6.895,0.16) {J};
+\draw[sefPurple,mark=diamond*,dashdotted,line width=0.8pt] (7.475,0.16) -- (7.975,0.16);
+\path plot[mark=diamond*,mark size=1.5pt,mark options={draw=sefPurple,fill=sefPurple}] coordinates {(7.725,0.16)};
+\node[anchor=west,font=\fontsize{6.5}{7.5}\selectfont] at (8.045,0.16) {R};
+\end{scope}
+\pgfresetboundingbox
+\path[use as bounding box] (0,0) rectangle (12.2,5.85);
+\end{tikzpicture}

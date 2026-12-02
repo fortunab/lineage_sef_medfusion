@@ -1,0 +1,32 @@
+% Shared by the article and the standalone figure documents.
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,positioning}
+\usepgfplotslibrary{fillbetween}
+\pgfplotsset{compat=1.18}
+\definecolor{sefBlue}{HTML}{224D8A}
+\definecolor{sefOrange}{HTML}{A8541D}
+\definecolor{sefPurple}{HTML}{A05CA6}
+\definecolor{sefGreen}{HTML}{24846B}
+\definecolor{sefAttack}{HTML}{B54B2C}
+\definecolor{sefPale}{HTML}{EDF2F8}
+\pgfplotsset{
+  sef axis/.style={
+    scale only axis, axis lines=left,
+    font=\fontsize{8}{9.4}\selectfont,
+    title style={font=\fontsize{9.4}{11}\selectfont},
+    label style={font=\fontsize{8}{9.4}\selectfont},
+    tick label style={font=\fontsize{7.5}{9}\selectfont},
+    axis line style={black!65,line width=0.35pt},
+    tick style={black!65,line width=0.35pt},
+    tick align=outside, grid=major,
+    grid style={black!10,line width=0.25pt},
+    legend style={font=\fontsize{6.6}{7.8}\selectfont,
+      draw=black!25,fill=white,fill opacity=0.9,text opacity=1,
+      at={(0.98,0.02)},anchor=south east,
+      inner sep=1.5pt,row sep=-1pt},
+    legend cell align=left,
+    clip=true,
+  },
+  sef unit axis/.style={sef axis,xmin=0,xmax=1.02,ymin=0,ymax=1.02,
+    xtick={0,0.2,0.4,0.6,0.8,1},ytick={0,0.2,0.4,0.6,0.8,1}},
+}

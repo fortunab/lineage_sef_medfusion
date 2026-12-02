@@ -1,0 +1,16 @@
+{
+  "packets_reconstructed": 340,
+  "metadata_digests_exact": true,
+  "raw_counts_match_summary": true,
+  "full_contracts_agree": true,
+  "protocol_and_executed_code_hashes_match": true,
+  "example_reports_replayed": [
+    "examples/kather2016/coherent_rewrite",
+    "examples/kather2016/lost_event",
+    "examples/kather2016/stale_calibration",
+    "examples/sipakmed/coherent_rewrite",
+    "examples/sipakmed/lost_event",
+    "examples/sipakmed/stale_calibration"
+  ],
+  "scaling_measurements": 96
+}

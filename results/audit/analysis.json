@@ -1,0 +1,166 @@
+{
+  "numbers": {
+    "AuditChanged": 300,
+    "AuditControls": 40,
+    "AuditTotalPackets": 340,
+    "AuditLocalRejected": 60,
+    "AuditFullRejected": 280,
+    "AuditBlindCases": 20,
+    "AuditLocalized": 280,
+    "AuditWrongAccepted": 732,
+    "AuditControlPredictions": 1280,
+    "KFamilyGroups": 10,
+    "KFamilyOverlap": 10,
+    "KFamilyUnmatched": 0,
+    "SClusterGroups": 966,
+    "SClusterOverlap": 0,
+    "KCostRatio": "131.6",
+    "SCostRatio": "98.8"
+  },
+  "accepted_control_prediction_errors": {
+    "kather2016/seed_17": {
+      "errors": {
+        "clean": 24,
+        "pgd20_08": 160
+      },
+      "predictions": 320
+    },
+    "kather2016/seed_29": {
+      "errors": {
+        "clean": 26,
+        "pgd20_08": 160
+      },
+      "predictions": 320
+    },
+    "sipakmed/seed_17": {
+      "errors": {
+        "clean": 21,
+        "pgd20_08": 160
+      },
+      "predictions": 320
+    },
+    "sipakmed/seed_29": {
+      "errors": {
+        "clean": 22,
+        "pgd20_08": 159
+      },
+      "predictions": 320
+    }
+  },
+  "family_counts_recomputed": {
+    "valid_seed17": {
+      "L": 0,
+      "S": 0,
+      "J": 0,
+      "R": 0
+    },
+    "valid_seed29": {
+      "L": 0,
+      "S": 0,
+      "J": 0,
+      "R": 0
+    },
+    "missing_model": {
+      "L": 20,
+      "S": 20,
+      "J": 20,
+      "R": 20
+    },
+    "confidence_range": {
+      "L": 20,
+      "S": 20,
+      "J": 20,
+      "R": 20
+    },
+    "duplicate_event": {
+      "L": 20,
+      "S": 20,
+      "J": 20,
+      "R": 20
+    },
+    "lost_event": {
+      "L": 0,
+      "S": 0,
+      "J": 20,
+      "R": 20
+    },
+    "stale_model": {
+      "L": 0,
+      "S": 0,
+      "J": 20,
+      "R": 20
+    },
+    "stale_calibration": {
+      "L": 0,
+      "S": 0,
+      "J": 20,
+      "R": 20
+    },
+    "source_rebinding": {
+      "L": 0,
+      "S": 0,
+      "J": 20,
+      "R": 20
+    },
+    "input_rebinding": {
+      "L": 0,
+      "S": 0,
+      "J": 20,
+      "R": 20
+    },
+    "class_payload": {
+      "L": 0,
+      "S": 0,
+      "J": 20,
+      "R": 20
+    },
+    "score_rule": {
+      "L": 0,
+      "S": 0,
+      "J": 20,
+      "R": 20
+    },
+    "flag_rule": {
+      "L": 0,
+      "S": 0,
+      "J": 20,
+      "R": 20
+    },
+    "checkpoint_bytes": {
+      "L": 0,
+      "S": 0,
+      "J": 20,
+      "R": 20
+    },
+    "calibration_bytes": {
+      "L": 0,
+      "S": 0,
+      "J": 20,
+      "R": 20
+    },
+    "split_overlap": {
+      "L": 0,
+      "S": 0,
+      "J": 20,
+      "R": 20
+    },
+    "coherent_rewrite": {
+      "L": 0,
+      "S": 0,
+      "J": 0,
+      "R": 0
+    }
+  },
+  "full_export_median_ms": {
+    "kather2016/L": 48.05800000031013,
+    "kather2016/S": 4899.430800000118,
+    "kather2016/J": 108.58399999960966,
+    "kather2016/R": 14293.601499999568,
+    "sipakmed/L": 48.444000000017695,
+    "sipakmed/S": 4369.887199999539,
+    "sipakmed/J": 135.85730000067997,
+    "sipakmed/R": 13427.834000000075
+  },
+  "raw_cases_and_summary_agree": true,
+  "signal_labels_and_prediction_ids_match_manifests": true
+}

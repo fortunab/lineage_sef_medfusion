@@ -1,0 +1,8 @@
+{
+  "checkpoint": "../../../../../checkpoints/sipakmed/seed_17/width_8.pt",
+  "calibration": "../../../../sipakmed/seed_17/calibration.json",
+  "manifest": "../../../../manifests/sipakmed.json",
+  "configuration": "../../../../config.json",
+  "clean_signals": "../../../../sipakmed/seed_17/clean_signals.npz",
+  "pgd_signals": "../../../../sipakmed/seed_17/pgd20_08_signals.npz"
+}

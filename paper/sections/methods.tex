@@ -1,0 +1,45 @@
+\section{Prediction Capture and Audit Contract}
+\label{sec:methods}
+\subsection{Evidence Retained at Capture}
+An audit packet contains observed predictions, a reference capture ledger, run bindings, source/split assertions, and artifact bytes. For run $r$, source identifier $i$, and input condition $q$, the prediction key is
+\begin{equation}
+ k(e)=(r,i,q).
+ \label{eq:key}
+\end{equation}
+Clean and perturbed inputs retain the same source identifier but have different conditions and processed-input digests. The observed record stores the predicted class, confidence, input-gradient norm, monitoring score, review flag, and digests for the source, processed input, checkpoint, and calibration.
+
+The reference ledger is assembled from recorded signal arrays and manifests. It associates each expected key with its source digest, processed-input digest, and probability-argmax class. Clean input digests come from the original capture; perturbed digests are retained in the attack arrays. The ledger remains an assertion by the capture process.
+
+Artifact files contain the checkpoint, calibration, configuration, source manifest, and clean and PGD signals. Run bindings identify the required checkpoint and calibration. Source memberships assign file digests and groups to training, tuning, calibration, or testing. Figure~\ref{fig:audit-architecture} separates observed records from additional evidence. Original provider images are not redistributed.
+
+\begin{figure}[t]
+\centering
+\paperfigure{audit_architecture}
+\caption{Audit scope. The same captured records and evidence feed the JSON and RDF contracts. The auditor checks consistency with that evidence; it does not establish diagnostic correctness or authenticate the capture process.}
+\label{fig:audit-architecture}
+\end{figure}
+
+\subsection{Contract Obligations}
+The contract requires one observed record for every expected key, with no duplicates or unexpected keys. Record fields must have the declared types and ranges; digest strings must contain 64 hexadecimal characters. Each record's run, dataset, seed, checkpoint, and calibration must agree with the run bindings. Its source, processed input, and class must agree with the corresponding ledger entry.
+
+The existing monitor combines confidence $c(x)=\max_j p_j(x)$ with a pseudo-label input gradient. With the predicted label detached before differentiation,
+\begin{align}
+ g(x)&=\left\|\nabla_x[-\log p_{\tilde y(x)}(x)]\right\|_2,\\
+ d(x)&=\alpha\min\{g(x)/s_g,1\}+(1-\alpha)(1-c(x)),\quad\alpha=0.5.
+ \label{eq:score}
+\end{align}
+The scale $s_g$ is the maximum gradient norm on clean calibration data, lower bounded by $10^{-12}$. The threshold $\tau$ is the clean score's empirical 95th percentile, using the higher-order statistic convention. Review means $d(x)>\tau$. The auditor recomputes the score from captured fields with a fixed residual tolerance of $2\times10^{-6}$ for float32 rounding, then checks the flag. This verifies the recorded decision rule, not its usefulness.
+
+For each supplied artifact $a$, the byte check requires
+\begin{equation}
+ \operatorname{SHA256}(B_a)=h_a,
+ \label{eq:hash}
+\end{equation}
+where $B_a$ is the supplied content and $h_a$ its declared digest. Split checks reject a source-file digest asserted in different partitions. They also check group disjointness for SIPaKMeD. Kather's primary partition uses individual tiles, so no patient-level group constraint is inferred.
+
+\subsection{Four Implementations}
+\textbf{L: JSONL local} checks required fields, types, finite numeric ranges, digest syntax, and duplicate keys. \textbf{S: RDF schema} applies equivalent SHACL constraints and a duplicate-key query. These configurations receive the observed records without the external ledger or artifact contract.
+
+\textbf{J: JSON contract} adds expected-key coverage, joins to the ledger and run bindings, score/flag recomputation, split checks, and byte verification. \textbf{R: RDF contract} implements the same obligations using SHACL, SPARQL, and byte verification. J and R receive exactly the same evidence. Their joins are implemented separately; both use the same SHA-256 primitive.
+
+PROV-O links each RDF observation to a processing activity and an input entity. Each export row has its own observation node, preserving duplicate keys. Reference nodes make missing observations queryable. Queries use no OWL inference. Each finding names an affected key or artifact and the violated rule. The artifact retains the shapes, queries, packets, and reports.

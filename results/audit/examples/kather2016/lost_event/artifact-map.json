@@ -1,0 +1,8 @@
+{
+  "checkpoint": "../../../../../checkpoints/kather2016/seed_17/width_8.pt",
+  "calibration": "../../../../kather2016/seed_17/calibration.json",
+  "manifest": "../../../../manifests/kather2016.json",
+  "configuration": "../../../../config.json",
+  "clean_signals": "../../../../kather2016/seed_17/clean_signals.npz",
+  "pgd_signals": "../../../../kather2016/seed_17/pgd20_08_signals.npz"
+}

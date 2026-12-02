@@ -1,0 +1,1186 @@
+[
+  {
+    "dataset": "kather2016",
+    "records": 32,
+    "method": "L",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 21718,
+        "representation_seconds": 0.0003679000001284294,
+        "audit_seconds": 0.00040999999964697054,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.0007778999997753999
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 21718,
+        "representation_seconds": 0.00037599999996018596,
+        "audit_seconds": 0.0004036999998788815,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.0007796999998390675
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 21718,
+        "representation_seconds": 0.00042239999947923934,
+        "audit_seconds": 0.0004462000006242306,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.0008686000001034699
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 32,
+    "method": "S",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 610,
+        "representation_seconds": 0.02357990000018617,
+        "audit_seconds": 0.060243899999477435,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.0838237999996636,
+        "metadata_bytes": 42444,
+        "serialization_seconds": 0.034800600000380655
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 610,
+        "representation_seconds": 0.01871209999990242,
+        "audit_seconds": 0.08049440000013419,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.09920650000003661,
+        "metadata_bytes": 42444,
+        "serialization_seconds": 0.05082909999964613
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 610,
+        "representation_seconds": 0.025694400000247697,
+        "audit_seconds": 0.07686879999982921,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.1025632000000769,
+        "metadata_bytes": 42444,
+        "serialization_seconds": 0.05171950000021752
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 32,
+    "method": "J",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1103832,
+        "representation_seconds": 0.01757420000012644,
+        "audit_seconds": 0.008936000000176136,
+        "hash_seconds": 0.0013584999996965053,
+        "total_seconds": 0.026510200000302575
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1103832,
+        "representation_seconds": 0.01519209999969462,
+        "audit_seconds": 0.007707800000389398,
+        "hash_seconds": 0.0013629000004584668,
+        "total_seconds": 0.022899900000084017
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1103832,
+        "representation_seconds": 0.012226499999997031,
+        "audit_seconds": 0.007402400000501075,
+        "hash_seconds": 0.0014221999999790569,
+        "total_seconds": 0.019628900000498106
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 32,
+    "method": "R",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 20861,
+        "representation_seconds": 0.7086762999997518,
+        "audit_seconds": 1.2116494000001694,
+        "hash_seconds": 0.0013569000002462417,
+        "total_seconds": 1.9203256999999212,
+        "metadata_bytes": 1631472,
+        "serialization_seconds": 1.4428915999997116
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 20861,
+        "representation_seconds": 0.7768285999991349,
+        "audit_seconds": 1.2025633000002927,
+        "hash_seconds": 0.0013793999996778439,
+        "total_seconds": 1.9793918999994276,
+        "metadata_bytes": 1631472,
+        "serialization_seconds": 1.5290200999997978
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 20861,
+        "representation_seconds": 0.6743925000000672,
+        "audit_seconds": 1.10481929999969,
+        "hash_seconds": 0.0013905000005252077,
+        "total_seconds": 1.7792117999997572,
+        "metadata_bytes": 1631472,
+        "serialization_seconds": 1.565102499999739
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 128,
+    "method": "L",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 86795,
+        "representation_seconds": 0.0021802999999636086,
+        "audit_seconds": 0.002413199999864446,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.004593499999828055
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 86795,
+        "representation_seconds": 0.0018788000006679795,
+        "audit_seconds": 0.0017741000001478824,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.003652900000815862
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 86795,
+        "representation_seconds": 0.0015306999994209036,
+        "audit_seconds": 0.0023653000007470837,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.0038960000001679873
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 128,
+    "method": "S",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 2434,
+        "representation_seconds": 0.08051340000019991,
+        "audit_seconds": 0.24029020000034507,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.320803600000545,
+        "metadata_bytes": 169010,
+        "serialization_seconds": 0.1905987999998615
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 2434,
+        "representation_seconds": 0.21279599999979837,
+        "audit_seconds": 0.22213130000000092,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.4349272999997993,
+        "metadata_bytes": 169010,
+        "serialization_seconds": 0.16319190000012895
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 2434,
+        "representation_seconds": 0.07248280000021623,
+        "audit_seconds": 0.27355959999931656,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.3460423999995328,
+        "metadata_bytes": 169010,
+        "serialization_seconds": 0.19196629999987636
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 128,
+    "method": "J",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1247234,
+        "representation_seconds": 0.016984900000352354,
+        "audit_seconds": 0.012268899999980931,
+        "hash_seconds": 0.0014220999992176075,
+        "total_seconds": 0.029253800000333285
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1247234,
+        "representation_seconds": 0.01820140000018,
+        "audit_seconds": 0.011093799999798648,
+        "hash_seconds": 0.0013734999993175734,
+        "total_seconds": 0.02929519999997865
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1247234,
+        "representation_seconds": 0.02141620000020339,
+        "audit_seconds": 0.014185799999722803,
+        "hash_seconds": 0.0014498000000457978,
+        "total_seconds": 0.03560199999992619
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 128,
+    "method": "R",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 23357,
+        "representation_seconds": 0.8212305999995806,
+        "audit_seconds": 1.6893187000005128,
+        "hash_seconds": 0.0017091999998228857,
+        "total_seconds": 2.5105493000000934,
+        "metadata_bytes": 1828071,
+        "serialization_seconds": 1.6994272000001729
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 23357,
+        "representation_seconds": 0.9044796999996834,
+        "audit_seconds": 1.5385333000003811,
+        "hash_seconds": 0.0013769999995929538,
+        "total_seconds": 2.4430130000000645,
+        "metadata_bytes": 1828071,
+        "serialization_seconds": 1.5181837000000087
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 23357,
+        "representation_seconds": 0.8171935999998823,
+        "audit_seconds": 1.6454904000001989,
+        "hash_seconds": 0.0014288000002125045,
+        "total_seconds": 2.462684000000081,
+        "metadata_bytes": 1828071,
+        "serialization_seconds": 1.7325558000002275
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 512,
+    "method": "L",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 347249,
+        "representation_seconds": 0.0059728999995058984,
+        "audit_seconds": 0.006768299999748706,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.012741199999254604
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 347249,
+        "representation_seconds": 0.0068283999999039224,
+        "audit_seconds": 0.007280200000423065,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.014108600000326987
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 347249,
+        "representation_seconds": 0.0056592999999338645,
+        "audit_seconds": 0.0066742000008161995,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.012333500000750064
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 512,
+    "method": "S",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 9730,
+        "representation_seconds": 0.4187050000000454,
+        "audit_seconds": 1.0552361999998539,
+        "hash_seconds": 0.0,
+        "total_seconds": 1.4739411999998993,
+        "metadata_bytes": 676347,
+        "serialization_seconds": 0.6837897999994311
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 9730,
+        "representation_seconds": 0.38749900000038906,
+        "audit_seconds": 1.050597899999957,
+        "hash_seconds": 0.0,
+        "total_seconds": 1.438096900000346,
+        "metadata_bytes": 676347,
+        "serialization_seconds": 0.6539382999999361
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 9730,
+        "representation_seconds": 0.2954737000000023,
+        "audit_seconds": 1.0175409000003128,
+        "hash_seconds": 0.0,
+        "total_seconds": 1.3130146000003151,
+        "metadata_bytes": 676347,
+        "serialization_seconds": 0.65466220000053
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 512,
+    "method": "J",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1821446,
+        "representation_seconds": 0.03552100000069913,
+        "audit_seconds": 0.026401999999507098,
+        "hash_seconds": 0.0014379000003827969,
+        "total_seconds": 0.06192300000020623
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1821446,
+        "representation_seconds": 0.028431100000489096,
+        "audit_seconds": 0.019473000000289176,
+        "hash_seconds": 0.001382700000249315,
+        "total_seconds": 0.04790410000077827
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1821446,
+        "representation_seconds": 0.028155499999229505,
+        "audit_seconds": 0.021523000000343018,
+        "hash_seconds": 0.0014148000000204775,
+        "total_seconds": 0.04967849999957252
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 512,
+    "method": "R",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 33341,
+        "representation_seconds": 1.195656400000189,
+        "audit_seconds": 3.8324069999998756,
+        "hash_seconds": 0.0014330000003610621,
+        "total_seconds": 5.028063400000065,
+        "metadata_bytes": 2616009,
+        "serialization_seconds": 2.394523599999957
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 33341,
+        "representation_seconds": 1.2075724999995145,
+        "audit_seconds": 3.946253200000683,
+        "hash_seconds": 0.0014468999997916399,
+        "total_seconds": 5.153825700000198,
+        "metadata_bytes": 2616009,
+        "serialization_seconds": 2.3951666999992085
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 33341,
+        "representation_seconds": 1.058367000000544,
+        "audit_seconds": 3.3542975999998816,
+        "hash_seconds": 0.0014345000008688658,
+        "total_seconds": 4.412664600000426,
+        "metadata_bytes": 2616009,
+        "serialization_seconds": 2.2061010999996142
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 2000,
+    "method": "L",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1358809,
+        "representation_seconds": 0.022744500000044354,
+        "audit_seconds": 0.025313500000265776,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.04805800000031013
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1358809,
+        "representation_seconds": 0.02286389999972016,
+        "audit_seconds": 0.025582999999642198,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.04844689999936236
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1358809,
+        "representation_seconds": 0.022656399999505084,
+        "audit_seconds": 0.025376000000505883,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.048032400000010966
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 2000,
+    "method": "S",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 38002,
+        "representation_seconds": 1.2961955000000671,
+        "audit_seconds": 3.603235300000051,
+        "hash_seconds": 0.0,
+        "total_seconds": 4.899430800000118,
+        "metadata_bytes": 2647326,
+        "serialization_seconds": 2.617849300000671
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 38002,
+        "representation_seconds": 1.506080799999836,
+        "audit_seconds": 3.6963676000004853,
+        "hash_seconds": 0.0,
+        "total_seconds": 5.202448400000321,
+        "metadata_bytes": 2647326,
+        "serialization_seconds": 2.4972702000004574
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 38002,
+        "representation_seconds": 1.4332163000008222,
+        "audit_seconds": 3.183173199999146,
+        "hash_seconds": 0.0,
+        "total_seconds": 4.616389499999968,
+        "metadata_bytes": 2647326,
+        "serialization_seconds": 2.448551500000576
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 2000,
+    "method": "J",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 4051398,
+        "representation_seconds": 0.06049849999999424,
+        "audit_seconds": 0.05023749999963911,
+        "hash_seconds": 0.0013378000003285706,
+        "total_seconds": 0.11073599999963335
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 4051398,
+        "representation_seconds": 0.060163699999975506,
+        "audit_seconds": 0.047938499999872874,
+        "hash_seconds": 0.001366500000585802,
+        "total_seconds": 0.10810219999984838
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 4051398,
+        "representation_seconds": 0.059844800000064424,
+        "audit_seconds": 0.048739199999545235,
+        "hash_seconds": 0.0014099999998506973,
+        "total_seconds": 0.10858399999960966
+      }
+    ]
+  },
+  {
+    "dataset": "kather2016",
+    "records": 2000,
+    "method": "R",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 72029,
+        "representation_seconds": 2.7576601000000664,
+        "audit_seconds": 11.535941399999501,
+        "hash_seconds": 0.001411000000189233,
+        "total_seconds": 14.293601499999568,
+        "metadata_bytes": 5676369,
+        "serialization_seconds": 5.437331699999959
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 72029,
+        "representation_seconds": 2.5896017000004576,
+        "audit_seconds": 12.258691299999555,
+        "hash_seconds": 0.0013445000004139729,
+        "total_seconds": 14.848293000000012,
+        "metadata_bytes": 5676369,
+        "serialization_seconds": 5.315503799999533
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 72029,
+        "representation_seconds": 2.9025166000001263,
+        "audit_seconds": 11.389001300000018,
+        "hash_seconds": 0.0014394999998330604,
+        "total_seconds": 14.291517900000144,
+        "metadata_bytes": 5676369,
+        "serialization_seconds": 5.250168699999449
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 32,
+    "method": "L",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 21122,
+        "representation_seconds": 0.0004106999995201477,
+        "audit_seconds": 0.00041770000007090857,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.0008283999995910563
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 21122,
+        "representation_seconds": 0.0004227999997965526,
+        "audit_seconds": 0.0004169000003457768,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.0008397000001423294
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 21122,
+        "representation_seconds": 0.0004427999992913101,
+        "audit_seconds": 0.00044440000056056306,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.0008871999998518731
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 32,
+    "method": "S",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 610,
+        "representation_seconds": 0.02118739999968966,
+        "audit_seconds": 0.06904670000039914,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.0902341000000888,
+        "metadata_bytes": 41087,
+        "serialization_seconds": 0.04301630000009027
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 610,
+        "representation_seconds": 0.021253199999591743,
+        "audit_seconds": 0.07846659999995609,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.09971979999954783,
+        "metadata_bytes": 41087,
+        "serialization_seconds": 0.04892240000026504
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 610,
+        "representation_seconds": 0.02184209999995801,
+        "audit_seconds": 0.06644169999981386,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.08828379999977187,
+        "metadata_bytes": 41087,
+        "serialization_seconds": 0.04812530000072002
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 32,
+    "method": "J",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 591650,
+        "representation_seconds": 0.008673400000589027,
+        "audit_seconds": 0.004753700000037497,
+        "hash_seconds": 0.0009211000005961978,
+        "total_seconds": 0.013427100000626524
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 591650,
+        "representation_seconds": 0.010158299999602605,
+        "audit_seconds": 0.00589620000027935,
+        "hash_seconds": 0.0009004000003187684,
+        "total_seconds": 0.016054499999881955
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 591650,
+        "representation_seconds": 0.009580199999618344,
+        "audit_seconds": 0.005600000000413274,
+        "hash_seconds": 0.0009416000002602232,
+        "total_seconds": 0.015180200000031618
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 32,
+    "method": "R",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 17057,
+        "representation_seconds": 0.5671994000003906,
+        "audit_seconds": 1.223875699999553,
+        "hash_seconds": 0.0008742999998503365,
+        "total_seconds": 1.7910750999999436,
+        "metadata_bytes": 1021648,
+        "serialization_seconds": 1.054446499999358
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 17057,
+        "representation_seconds": 0.5240800999999919,
+        "audit_seconds": 1.3218243999999686,
+        "hash_seconds": 0.0009743000000526081,
+        "total_seconds": 1.8459044999999605,
+        "metadata_bytes": 1021648,
+        "serialization_seconds": 1.0615999000001466
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 17057,
+        "representation_seconds": 0.56558270000005,
+        "audit_seconds": 1.3471159000000625,
+        "hash_seconds": 0.0009562999994159327,
+        "total_seconds": 1.9126986000001125,
+        "metadata_bytes": 1021648,
+        "serialization_seconds": 1.30121009999948
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 128,
+    "method": "L",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 84516,
+        "representation_seconds": 0.001969200000530691,
+        "audit_seconds": 0.002405700000053912,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.004374900000584603
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 84516,
+        "representation_seconds": 0.002213599999777216,
+        "audit_seconds": 0.0023315999997066683,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.004545199999483884
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 84516,
+        "representation_seconds": 0.0014912000006006565,
+        "audit_seconds": 0.0016587000000072294,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.003149900000607886
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 128,
+    "method": "S",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 2434,
+        "representation_seconds": 0.1764952000003177,
+        "audit_seconds": 0.23134449999997742,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.4078397000002951,
+        "metadata_bytes": 163618,
+        "serialization_seconds": 0.15226690000054077
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 2434,
+        "representation_seconds": 0.0878712000003361,
+        "audit_seconds": 0.22342099999968923,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.31129220000002533,
+        "metadata_bytes": 163618,
+        "serialization_seconds": 0.15161340000031487
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 2434,
+        "representation_seconds": 0.06421230000069045,
+        "audit_seconds": 0.20363209999959508,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.26784440000028553,
+        "metadata_bytes": 163618,
+        "serialization_seconds": 0.13359399999990273
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 128,
+    "method": "J",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 731686,
+        "representation_seconds": 0.010583600000245497,
+        "audit_seconds": 0.006600499999876774,
+        "hash_seconds": 0.0008690000004207832,
+        "total_seconds": 0.01718410000012227
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 731686,
+        "representation_seconds": 0.010906600000453182,
+        "audit_seconds": 0.006719699999848672,
+        "hash_seconds": 0.0008667000001878478,
+        "total_seconds": 0.017626300000301853
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 731686,
+        "representation_seconds": 0.011775300000408606,
+        "audit_seconds": 0.007434000000102969,
+        "hash_seconds": 0.0008724999997866689,
+        "total_seconds": 0.019209300000511575
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 128,
+    "method": "R",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 19553,
+        "representation_seconds": 0.7448850000000675,
+        "audit_seconds": 2.0152591000005486,
+        "hash_seconds": 0.0009130999997069011,
+        "total_seconds": 2.760144100000616,
+        "metadata_bytes": 1212804,
+        "serialization_seconds": 1.3178914999998597
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 19553,
+        "representation_seconds": 0.6228799999998955,
+        "audit_seconds": 1.6648850999999922,
+        "hash_seconds": 0.0008948000004238565,
+        "total_seconds": 2.2877650999998878,
+        "metadata_bytes": 1212804,
+        "serialization_seconds": 1.1787756000003355
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 19553,
+        "representation_seconds": 0.6001092000005883,
+        "audit_seconds": 1.687312699999893,
+        "hash_seconds": 0.0009460999999646447,
+        "total_seconds": 2.2874219000004814,
+        "metadata_bytes": 1212804,
+        "serialization_seconds": 1.179226799999924
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 512,
+    "method": "L",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 331717,
+        "representation_seconds": 0.008234199999606062,
+        "audit_seconds": 0.007126299999981711,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.015360499999587773
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 331717,
+        "representation_seconds": 0.005753700000241224,
+        "audit_seconds": 0.006759099999726459,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.012512799999967683
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 331717,
+        "representation_seconds": 0.005906700000195997,
+        "audit_seconds": 0.007342099999732454,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.013248799999928451
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 512,
+    "method": "S",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 9730,
+        "representation_seconds": 0.3557002999996257,
+        "audit_seconds": 1.0064069000000018,
+        "hash_seconds": 0.0,
+        "total_seconds": 1.3621071999996275,
+        "metadata_bytes": 642299,
+        "serialization_seconds": 0.6881855000001451
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 9730,
+        "representation_seconds": 0.30614390000027925,
+        "audit_seconds": 0.946947800000089,
+        "hash_seconds": 0.0,
+        "total_seconds": 1.2530917000003683,
+        "metadata_bytes": 642299,
+        "serialization_seconds": 0.7008962999998403
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 9730,
+        "representation_seconds": 0.42163559999971767,
+        "audit_seconds": 1.087245300000177,
+        "hash_seconds": 0.0,
+        "total_seconds": 1.5088808999998946,
+        "metadata_bytes": 642299,
+        "serialization_seconds": 0.6499714000001404
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 512,
+    "method": "J",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1279392,
+        "representation_seconds": 0.023075399999470392,
+        "audit_seconds": 0.018657100000382343,
+        "hash_seconds": 0.0009659999996074475,
+        "total_seconds": 0.041732499999852735
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1279392,
+        "representation_seconds": 0.02279110000017681,
+        "audit_seconds": 0.017337899999802175,
+        "hash_seconds": 0.0008761999997659586,
+        "total_seconds": 0.04012899999997899
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1279392,
+        "representation_seconds": 0.024804499999845575,
+        "audit_seconds": 0.017547299999932875,
+        "hash_seconds": 0.0008858999999574735,
+        "total_seconds": 0.04235179999977845
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 512,
+    "method": "R",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 29537,
+        "representation_seconds": 1.1377769000000626,
+        "audit_seconds": 4.058401299999787,
+        "hash_seconds": 0.0009154000008493313,
+        "total_seconds": 5.196178199999849,
+        "metadata_bytes": 1959636,
+        "serialization_seconds": 2.111742399999457
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 29537,
+        "representation_seconds": 1.1985407000001942,
+        "audit_seconds": 3.4011897999998837,
+        "hash_seconds": 0.0009260999995603925,
+        "total_seconds": 4.599730500000078,
+        "metadata_bytes": 1959636,
+        "serialization_seconds": 1.8531125000008615
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 29537,
+        "representation_seconds": 1.0352243000006638,
+        "audit_seconds": 3.4382728000000498,
+        "hash_seconds": 0.0008757000005061855,
+        "total_seconds": 4.4734971000007135,
+        "metadata_bytes": 1959636,
+        "serialization_seconds": 1.9107534000004307
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 1722,
+    "method": "L",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1094442,
+        "representation_seconds": 0.023148799999944458,
+        "audit_seconds": 0.02656719999959023,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.04971599999953469
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1094442,
+        "representation_seconds": 0.021329600000171922,
+        "audit_seconds": 0.027114399999845773,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.048444000000017695
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 1094442,
+        "representation_seconds": 0.021639499999764666,
+        "audit_seconds": 0.023646999999982654,
+        "hash_seconds": 0.0,
+        "total_seconds": 0.04528649999974732
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 1722,
+    "method": "S",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 32720,
+        "representation_seconds": 1.261046399999941,
+        "audit_seconds": 3.108840799999598,
+        "hash_seconds": 0.0,
+        "total_seconds": 4.369887199999539,
+        "metadata_bytes": 2121160,
+        "serialization_seconds": 1.943042100000639
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 32720,
+        "representation_seconds": 1.2512488000002122,
+        "audit_seconds": 2.953222099999948,
+        "hash_seconds": 0.0,
+        "total_seconds": 4.20447090000016,
+        "metadata_bytes": 2121160,
+        "serialization_seconds": 2.190351900000678
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 32720,
+        "representation_seconds": 1.29274869999972,
+        "audit_seconds": 3.1691771000005247,
+        "hash_seconds": 0.0,
+        "total_seconds": 4.461925800000245,
+        "metadata_bytes": 2121160,
+        "serialization_seconds": 2.2050852000002124
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 1722,
+    "method": "J",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 2973032,
+        "representation_seconds": 0.05376989999967918,
+        "audit_seconds": 0.04138610000063636,
+        "hash_seconds": 0.0008950000001277658,
+        "total_seconds": 0.09515600000031554
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 2973032,
+        "representation_seconds": 0.059751800000412914,
+        "audit_seconds": 0.21651329999986046,
+        "hash_seconds": 0.0009180000006381306,
+        "total_seconds": 0.2762651000002734
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "metadata_bytes": 2973032,
+        "representation_seconds": 0.07542660000035539,
+        "audit_seconds": 0.06043070000032458,
+        "hash_seconds": 0.0009432999995624414,
+        "total_seconds": 0.13585730000067997
+      }
+    ]
+  },
+  {
+    "dataset": "sipakmed",
+    "records": 1722,
+    "method": "R",
+    "measurements": [
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 60997,
+        "representation_seconds": 2.32487140000012,
+        "audit_seconds": 11.102962599999955,
+        "hash_seconds": 0.0009391000003233785,
+        "total_seconds": 13.427834000000075,
+        "metadata_bytes": 4267361,
+        "serialization_seconds": 4.576519900000676
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 60997,
+        "representation_seconds": 2.555060699999558,
+        "audit_seconds": 11.852397999999994,
+        "hash_seconds": 0.0009967999994842103,
+        "total_seconds": 14.407458699999552,
+        "metadata_bytes": 4267361,
+        "serialization_seconds": 4.860924999999952
+      },
+      {
+        "rejected": false,
+        "issues": [],
+        "triples": 60997,
+        "representation_seconds": 1.9518387999996776,
+        "audit_seconds": 9.11577810000017,
+        "hash_seconds": 0.0008747000001676497,
+        "total_seconds": 11.067616899999848,
+        "metadata_bytes": 4267361,
+        "serialization_seconds": 4.073042299999543
+      }
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+% Native TikZ; the contract comparison uses identical evidence.
+\begin{tikzpicture}[x=1cm,y=1cm,
+ box/.style={draw=sefBlue,fill=sefPale,rounded corners=2pt,
+   align=center,minimum height=1.0cm,inner sep=3pt,
+   font=\fontsize{8}{9.5}\selectfont},
+ flow/.style={-{Stealth[length=3pt,width=3pt]},line width=0.65pt}]
+\node[box,text width=3.8cm] (records) at (2.3,3.4)
+ {Observed predictions\\keys, labels, scores, flags};
+\node[box,text width=6.0cm] (evidence) at (8.4,3.4)
+ {Capture ledger and run bindings\\source memberships and artifact bytes};
+\node[box,text width=3.8cm] (local) at (2.3,1.45)
+ {L: JSONL local\\S: RDF schema};
+\node[box,text width=6.0cm] (full) at (8.4,1.45)
+ {J: JSON contract\\R: RDF contract};
+\draw[flow] (records.south) -- (local.north);
+\draw[flow] (records.south east) -- (full.north west);
+\draw[flow] (evidence.south) -- (full.north);
+\node[font=\fontsize{7.5}{9}\selectfont,align=center] (finding) at (6.1,0.2)
+ {Finding: affected prediction key or artifact, and violated rule};
+\draw[flow] (local.south) -- (4.8,0.55);
+\draw[flow] (full.south) -- (7.4,0.55);
+\pgfresetboundingbox
+\path[use as bounding box] (0,-0.05) rectangle (12.2,4.35);
+\end{tikzpicture}

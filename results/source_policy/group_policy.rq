@@ -1,0 +1,4 @@
+PREFIX p: <urn:sef:source-policy:>
+SELECT ?group WHERE {
+ ?record a p:Membership; p:group ?group; p:split ?split .
+} GROUP BY ?group HAVING (COUNT(DISTINCT ?split) > 1)

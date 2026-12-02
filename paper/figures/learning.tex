@@ -1,0 +1,41 @@
+% Mean and sample SD across the declared initialization seeds.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\begin{axis}[sef axis,anchor=south west,at={(1.15cm,1.05cm)},width=4.7cm,height=3.55cm,xlabel={Epoch},ylabel={Tuning macro F1 (\%)},xmin=1,xmax=25,xtick={1,5,10,15,20,25}]
+\addplot[draw=none,name path=d0w8upper,forget plot] table[x=epoch,y=upper] {figures/data/kather2016_learning_width_8.dat};
+\addplot[draw=none,name path=d0w8lower,forget plot] table[x=epoch,y=lower] {figures/data/kather2016_learning_width_8.dat};
+\addplot[fill=sefBlue,fill opacity=0.13,draw=none,forget plot] fill between[of=d0w8upper and d0w8lower];
+\addplot[sefBlue,line width=0.8pt,no marks] table[x=epoch,y=mean] {figures/data/kather2016_learning_width_8.dat};
+\addlegendentry{width 8}
+\addplot[draw=none,name path=d0w16upper,forget plot] table[x=epoch,y=upper] {figures/data/kather2016_learning_width_16.dat};
+\addplot[draw=none,name path=d0w16lower,forget plot] table[x=epoch,y=lower] {figures/data/kather2016_learning_width_16.dat};
+\addplot[fill=sefOrange,fill opacity=0.13,draw=none,forget plot] fill between[of=d0w16upper and d0w16lower];
+\addplot[sefOrange,line width=0.8pt,no marks] table[x=epoch,y=mean] {figures/data/kather2016_learning_width_16.dat};
+\addlegendentry{width 16}
+\addplot[draw=none,name path=d0w32upper,forget plot] table[x=epoch,y=upper] {figures/data/kather2016_learning_width_32.dat};
+\addplot[draw=none,name path=d0w32lower,forget plot] table[x=epoch,y=lower] {figures/data/kather2016_learning_width_32.dat};
+\addplot[fill=sefGreen,fill opacity=0.13,draw=none,forget plot] fill between[of=d0w32upper and d0w32lower];
+\addplot[sefGreen,line width=0.8pt,no marks] table[x=epoch,y=mean] {figures/data/kather2016_learning_width_32.dat};
+\addlegendentry{width 32}
+\end{axis}
+\begin{axis}[sef axis,anchor=south west,at={(7.25cm,1.05cm)},width=4.7cm,height=3.55cm,xlabel={Epoch},ylabel={Tuning macro F1 (\%)},xmin=1,xmax=25,xtick={1,5,10,15,20,25}]
+\addplot[draw=none,name path=d1w8upper,forget plot] table[x=epoch,y=upper] {figures/data/sipakmed_learning_width_8.dat};
+\addplot[draw=none,name path=d1w8lower,forget plot] table[x=epoch,y=lower] {figures/data/sipakmed_learning_width_8.dat};
+\addplot[fill=sefBlue,fill opacity=0.13,draw=none,forget plot] fill between[of=d1w8upper and d1w8lower];
+\addplot[sefBlue,line width=0.8pt,no marks] table[x=epoch,y=mean] {figures/data/sipakmed_learning_width_8.dat};
+\addlegendentry{width 8}
+\addplot[draw=none,name path=d1w16upper,forget plot] table[x=epoch,y=upper] {figures/data/sipakmed_learning_width_16.dat};
+\addplot[draw=none,name path=d1w16lower,forget plot] table[x=epoch,y=lower] {figures/data/sipakmed_learning_width_16.dat};
+\addplot[fill=sefOrange,fill opacity=0.13,draw=none,forget plot] fill between[of=d1w16upper and d1w16lower];
+\addplot[sefOrange,line width=0.8pt,no marks] table[x=epoch,y=mean] {figures/data/sipakmed_learning_width_16.dat};
+\addlegendentry{width 16}
+\addplot[draw=none,name path=d1w32upper,forget plot] table[x=epoch,y=upper] {figures/data/sipakmed_learning_width_32.dat};
+\addplot[draw=none,name path=d1w32lower,forget plot] table[x=epoch,y=lower] {figures/data/sipakmed_learning_width_32.dat};
+\addplot[fill=sefGreen,fill opacity=0.13,draw=none,forget plot] fill between[of=d1w32upper and d1w32lower];
+\addplot[sefGreen,line width=0.8pt,no marks] table[x=epoch,y=mean] {figures/data/sipakmed_learning_width_32.dat};
+\addlegendentry{width 32}
+\end{axis}
+\node[anchor=south,font=\fontsize{9.4}{11}\selectfont] at (3.5,4.8500) {Kather 2016};
+\node[anchor=south,font=\fontsize{9.4}{11}\selectfont] at (9.6,4.8500) {SIPaKMeD};
+\pgfresetboundingbox
+\path[use as bounding box] (0,0) rectangle (12.2,5.556);
+\end{tikzpicture}

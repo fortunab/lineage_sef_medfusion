@@ -1,0 +1,13 @@
+\section{Interpretation and Limits}
+\label{sec:discussion}
+\subsection{What the Comparison Supports}
+The added coverage comes from expected records, explicit bindings, consistency rules, and artifact bytes. J and R have the same information and reach the same verdicts. A system already retaining these relations in JSON or relational tables has no detection-based reason, from this experiment, to migrate to RDF.
+
+RDF supplies a standard vocabulary and declarative queries for retrieving dependencies. Whether those properties justify the measured cost depends on the surrounding system. Interoperability between institutions, engineering effort, and time to resolve incidents remain unmeasured. The demonstrated output is a finding that names a key, field, or artifact, together with retained context for reproducing it. Coverage still depends on a correct ledger and an appropriate policy, as the Kather grouping analysis shows.
+
+\subsection{Threat Model and Experimental Limits}
+We designed the interventions alongside the contract. Their counts describe coverage for known transformations. Changed packets cover two datasets, ten batches per dataset, and one model seed. The comparison uses local implementations, rather than production logging, MLflow, ML Metadata, or a graph database.
+
+The packet has no signed root of trust. Hash equality detects change relative to a retained digest, but a writer can replace both. The coherent-rewrite control exposes this limit. The auditor also relies on captured assertions rather than replaying preprocessing and inference, so a bug shared by the export and ledger can survive. Stronger replay would require retained inputs and independently protected source and checkpoint identities.
+
+The workload uses small networks and reduced-resolution images. Kather's tile split may share slide dependencies; SIPaKMeD clusters are not verified patient identifiers. Site transfer, patient-level generalization, and clinical diagnosis remain unevaluated. Single-start PGD is a restricted stress test, and the reported monitor provides little protection even within that test.

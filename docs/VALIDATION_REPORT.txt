@@ -1,0 +1,92 @@
+CURRENT AUDIT REVISION - 2 December 2026
+
+Title: Auditing Prediction Lineage in Histology and Cytology
+LLNCS and AINA svproc: 12 pages each, including 17 references.
+All 24 article pages and both main standalone figures visually inspected.
+No overfull boxes or unresolved references. All fonts embedded; no Type 3
+fonts or raster image objects in the article or the six figure PDFs.
+
+New fault-injection study: 300 changed packets and 40 valid controls.
+L/S reject 60 changed packets; J/R reject 280, with identical full-contract
+verdicts over all 340 packets. All 40 controls accepted. All 20 coherent
+evidence rewrites accepted, demonstrating the authenticity boundary.
+Every rejected R packet identifies the injected target (280 cases).
+Accepted controls contain 732 benchmark-label errors in 1,280 observations.
+
+Unmodified manifest audit: Kather has 10 inferred filename families, all
+spanning partitions; zero unmatched filenames. SIPaKMeD has 966 source
+clusters with zero cross-partition overlaps. Neither is claimed to supply
+verified patient IDs. Python and SPARQL group sets agree exactly.
+
+Independent verification: all 340 packet metadata digests reconstructed
+exactly; raw counts match summary; six representative J/R reports replayed;
+all protocol/executed-code hashes match; 96 scaling repetitions checked.
+Unit tests: 20 passed. Git staging and both EOL checkout settings preserve
+the measured byte identities. Source diffs remain enabled.
+
+Original 160 result files and 21 checkpoints are byte-identical to the
+previous validated reconstruction. No models were retrained for this study.
+Main manuscript scope now excludes NAS, FedAvg, and TNM contributions.
+The original implementations and secondary analyses remain available.
+
+See AUDIT_DELIVERY_VALIDATION.json, results/audit/independent_verification.json,
+results/audit/analysis.json, results/source_policy/, and the protocol files.
+No remote GitHub publication, Overleaf account upload, or conference
+submission was performed. No AI-text-detector score was measured or promised.
+
+HISTORICAL VALIDATION RECORD FROM THE PREVIOUS RECONSTRUCTION
+-----------------------------------------------------------
+VALIDATION OF THE DELIVERED RECONSTRUCTION
+
+Date: 25 November 2026
+LLNCS PDF pages including references: 12
+Official AINA svproc PDF pages including references: 12
+Unit tests: 14 passed.
+Primary training runs: 18 (two datasets, three widths, three seeds).
+Primary perturbation evaluations: 36.
+Independent training repeats: 2; weights and probabilities match bit for bit.
+Independent attack-minibatch replays: 12; processed-input SHA-256 hashes match.
+RDF graphs: 2; SHACL conformance, negative controls and SPARQL/event counts checked.
+Federated models: 2; final probabilities and checkpoint hashes checked.
+Kather filename-family holdout: separately trained and evaluated.
+Template class files: byte-identical to their supplied/downloaded originals.
+Both final PDFs: compiled, page-count checked, and visually inspected.
+
+kather2016
+  Selected clean accuracy: 87.53% (sample SD 1.72 percentage points).
+  PGD-20 at 8/255 classification accuracy: 0.03%.
+  PGD successful-attack detection: 1.12%.
+  Clean FPR at that operating point: 4.97%.
+  Final-round FedAvg accuracy (one seed, shorter budget): 48.00%.
+
+sipakmed
+  Selected clean accuracy: 86.02% (sample SD 1.78 percentage points).
+  PGD-20 at 8/255 classification accuracy: 0.46%.
+  PGD successful-attack detection: 0.09%.
+  Clean FPR at that operating point: 6.85%.
+  Final-round FedAvg accuracy (one seed, shorter budget): 46.34%.
+
+Interpretation: the implemented monitor misses successful adversarial inputs; the measurements do not validate a robust or clinically deployable classifier.
+The main Kather evaluation is tile-level. A separate inferred filename-family holdout is reported; neither split is claimed to establish verified patient independence.
+TNM stages are never inferred from these class labels. External TNM records require source, system and edition metadata.
+The federated experiment is a single-process balanced IID simulation without a privacy guarantee.
+
+No GitHub publication, Overleaf account upload, EDAS submission, copyright signature, or registration was performed.
+
+
+MODULAR SECTIONS AND TIKZ REVISION - 26 November 2026
+The latest three-objective Introduction and expanded Related Work are retained.
+Ten article components are separate files in paper/sections/.
+All article body content is preserved from the revised manuscript after
+normalizing whitespace and substituting the figure-rendering command.
+All numerical table/macro files, experimental results, and checkpoints are
+byte-identical to the previous validated artifacts. No models were retrained.
+Four figures have editable TikZ/PGFPlots sources and cached PDFs compiled from
+those sources. Inline TikZ is the default article rendering mode.
+All 3,722 scatter points are retained and match the recorded arrays exactly.
+All exported ROC coordinates, AUROC values, and learning means/sample SDs
+match the original calculations. Source/table hashes are in plot_manifest.json.
+Both article PDFs contain 12 pages including references. All 24 article pages
+and all four standalone figures were rendered and visually inspected.
+All PDF fonts are embedded. No raster images or Type 3 fonts are embedded.
+See docs/TIKZ_VALIDATION.json and docs/TIKZ_FIGURES.md for the detailed checks.

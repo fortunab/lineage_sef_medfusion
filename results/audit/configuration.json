@@ -1,0 +1,28 @@
+{
+  "protocol_sha256": "20acd2917d56e3f2c2d196fd64c9042c177ec80be8997fb0233f65aa045cde9e",
+  "selection_seed": 20261202,
+  "batches_per_dataset": 10,
+  "images_per_batch": 16,
+  "fault_families": [
+    "missing_model",
+    "confidence_range",
+    "duplicate_event",
+    "lost_event",
+    "stale_model",
+    "stale_calibration",
+    "source_rebinding",
+    "input_rebinding",
+    "class_payload",
+    "score_rule",
+    "flag_rule",
+    "checkpoint_bytes",
+    "calibration_bytes",
+    "split_overlap",
+    "coherent_rewrite"
+  ],
+  "pilot": false,
+  "code_sha256": {
+    "audit.py": "27a0e522fe032d436079cf64278db03ba6af493f55b2cbc703421085ed2eb4da",
+    "audit_study.py": "a8699c301b746291465c983c61c57aaba60b5df223fe936cff9ccaace3570bec"
+  }
+}

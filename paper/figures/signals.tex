@@ -1,0 +1,25 @@
+% Every recorded clean/PGD point is included.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\begin{axis}[sef unit axis,anchor=south west,at={(1.15cm,1.05cm)},width=4.7cm,height=3.55cm,
+  xlabel={Calibrated gradient (clipped)},ylabel={Maximum confidence}]
+\addplot[only marks,sefBlue,mark=*,mark size=0.65pt,opacity=0.24,mark options={line width=0.35pt}] table[x=gradient,y=confidence] {figures/data/kather2016_clean_scatter.dat};
+\addlegendentry{Clean}
+\addplot[only marks,sefAttack,mark=x,mark size=0.65pt,opacity=0.24,mark options={line width=0.35pt}] table[x=gradient,y=confidence] {figures/data/kather2016_pgd20_08_scatter.dat};
+\addlegendentry{PGD 8/255}
+\addplot[black!80,dashed,line width=0.6pt] coordinates {(0,0.10887384414672852) (1,1.1088738441467285)};
+\addlegendentry{Flag boundary}
+\end{axis}
+\begin{axis}[sef unit axis,anchor=south west,at={(7.25cm,1.05cm)},width=4.7cm,height=3.55cm,
+  xlabel={Calibrated gradient (clipped)},ylabel={Maximum confidence}]
+\addplot[only marks,sefBlue,mark=*,mark size=0.65pt,opacity=0.24,mark options={line width=0.35pt}] table[x=gradient,y=confidence] {figures/data/sipakmed_clean_scatter.dat};
+\addlegendentry{Clean}
+\addplot[only marks,sefAttack,mark=x,mark size=0.65pt,opacity=0.24,mark options={line width=0.35pt}] table[x=gradient,y=confidence] {figures/data/sipakmed_pgd20_08_scatter.dat};
+\addlegendentry{PGD 8/255}
+\addplot[black!80,dashed,line width=0.6pt] coordinates {(0,0.056628227233886719) (1,1.0566282272338867)};
+\addlegendentry{Flag boundary}
+\end{axis}
+\node[anchor=south,font=\fontsize{9.4}{11}\selectfont] at (3.5,4.8500) {Kather 2016};
+\node[anchor=south,font=\fontsize{9.4}{11}\selectfont] at (9.6,4.8500) {SIPaKMeD};
+\pgfresetboundingbox
+\path[use as bounding box] (0,0) rectangle (12.2,5.556);
+\end{tikzpicture}

@@ -1,0 +1,79 @@
+{
+  "dataset": "kather2016",
+  "trial": 0,
+  "image_ids": [
+    "Kather_texture_2016_image_tiles_5000/02_STROMA/10D03_CRC-Prim-HE-03.tif_Row_1_Col_301.tif",
+    "Kather_texture_2016_image_tiles_5000/06_MUCOSA/152F9_CRC-Prim-HE-06_001.tif_Row_451_Col_901.tif",
+    "Kather_texture_2016_image_tiles_5000/07_ADIPOSE/12855_CRC-Prim-HE-05_032.tif_Row_1351_Col_1501.tif",
+    "Kather_texture_2016_image_tiles_5000/06_MUCOSA/1F50_CRC-Prim-HE-05.tif_Row_451_Col_1351.tif",
+    "Kather_texture_2016_image_tiles_5000/06_MUCOSA/1799_CRC-Prim-HE-06_001.tif_Row_1651_Col_1.tif",
+    "Kather_texture_2016_image_tiles_5000/01_TUMOR/7DE6_CRC-Prim-HE-02_004b.tif_Row_1_Col_151.tif",
+    "Kather_texture_2016_image_tiles_5000/03_COMPLEX/10681_CRC-Prim-HE-03_026.tif_Row_451_Col_601.tif",
+    "Kather_texture_2016_image_tiles_5000/03_COMPLEX/43C1_CRC-Prim-HE-05_009a.tif_Row_1_Col_901.tif",
+    "Kather_texture_2016_image_tiles_5000/02_STROMA/14510_CRC-Prim-HE-03_030.tif_Row_151_Col_301.tif",
+    "Kather_texture_2016_image_tiles_5000/01_TUMOR/15E06_CRC-Prim-HE-01_015.tif_Row_151_Col_151.tif",
+    "Kather_texture_2016_image_tiles_5000/04_LYMPHO/770C_CRC-Prim-HE-05_003.tif_Row_451_Col_1651.tif",
+    "Kather_texture_2016_image_tiles_5000/04_LYMPHO/15668_CRC-Prim-HE-01_004.tif_Row_601_Col_1201.tif",
+    "Kather_texture_2016_image_tiles_5000/04_LYMPHO/CC37_CRC-Prim-HE-05_010.tif_Row_151_Col_1.tif",
+    "Kather_texture_2016_image_tiles_5000/08_EMPTY/115BD_CRC-Prim-HE-06_005.tif_Row_1801_Col_1.tif",
+    "Kather_texture_2016_image_tiles_5000/08_EMPTY/11F1F_CRC-Prim-HE-06_005.tif_Row_6451_Col_1051.tif",
+    "Kather_texture_2016_image_tiles_5000/08_EMPTY/10DE3_CRC-Prim-HE-06_005.tif_Row_4501_Col_3151.tif"
+  ],
+  "mutation": {
+    "family": "lost_event",
+    "target": "kather2016-17-0ed33bdda0ad|Kather_texture_2016_image_tiles_5000/06_MUCOSA/152F9_CRC-Prim-HE-06_001.tif_Row_451_Col_901.tif|clean",
+    "packet_metadata_sha256": "2fff0712ecf2c6d39092b9e9afff105a535511adc07d90128880af1fdcbd1bc2"
+  },
+  "methods": {
+    "S": {
+      "rejected": false,
+      "issues": [],
+      "triples": 591,
+      "representation_seconds": 0.016739400000005844,
+      "audit_seconds": 0.059508199999982025,
+      "hash_seconds": 0.0,
+      "total_seconds": 0.07624759999998787,
+      "target_localized": false
+    },
+    "J": {
+      "rejected": true,
+      "issues": [
+        {
+          "code": "missing_event",
+          "target": "kather2016-17-0ed33bdda0ad|Kather_texture_2016_image_tiles_5000/06_MUCOSA/152F9_CRC-Prim-HE-06_001.tif_Row_451_Col_901.tif|clean"
+        }
+      ],
+      "metadata_bytes": 1103272,
+      "representation_seconds": 0.01281120000021474,
+      "audit_seconds": 0.008224799999879906,
+      "hash_seconds": 0.001357099999950151,
+      "total_seconds": 0.021036000000094646,
+      "target_localized": true
+    },
+    "R": {
+      "rejected": true,
+      "issues": [
+        {
+          "code": "missing_event",
+          "target": "kather2016-17-0ed33bdda0ad|Kather_texture_2016_image_tiles_5000/06_MUCOSA/152F9_CRC-Prim-HE-06_001.tif_Row_451_Col_901.tif|clean"
+        }
+      ],
+      "triples": 20841,
+      "representation_seconds": 0.7048846999996385,
+      "audit_seconds": 1.0763107000002492,
+      "hash_seconds": 0.0013981000001876964,
+      "total_seconds": 1.7811953999998877,
+      "target_localized": true
+    },
+    "L": {
+      "rejected": false,
+      "issues": [],
+      "metadata_bytes": 21073,
+      "representation_seconds": 0.000530300000718853,
+      "audit_seconds": 0.0005353999995350023,
+      "hash_seconds": 0.0,
+      "total_seconds": 0.0010657000002538553,
+      "target_localized": false
+    }
+  }
+}

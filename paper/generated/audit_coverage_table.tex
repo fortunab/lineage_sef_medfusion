@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\caption{Rejected packets out of 20 for each intervention or control. Each intervention is applied separately to ten batches per dataset. L/S use local records; J/R receive the same additional evidence. The coherent rewrite retains internal consistency.}
+\label{tab:audit-coverage}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Intervention or control & L & S & J & R \\
+\midrule
+Valid capture, seed 17 & 0 & 0 & 0 & 0 \\
+Valid replacement run, seed 29 & 0 & 0 & 0 & 0 \\
+Missing model digest & 20 & 20 & 20 & 20 \\
+Confidence outside range & 20 & 20 & 20 & 20 \\
+Duplicate prediction key & 20 & 20 & 20 & 20 \\
+Lost unflagged event & 0 & 0 & 20 & 20 \\
+Checkpoint from another seed & 0 & 0 & 20 & 20 \\
+Calibration from another seed & 0 & 0 & 20 & 20 \\
+Source image rebound & 0 & 0 & 20 & 20 \\
+Processed input rebound & 0 & 0 & 20 & 20 \\
+Class / capture mismatch & 0 & 0 & 20 & 20 \\
+Inconsistent score & 0 & 0 & 20 & 20 \\
+Inconsistent review flag & 0 & 0 & 20 & 20 \\
+Altered checkpoint bytes & 0 & 0 & 20 & 20 \\
+Altered calibration bytes & 0 & 0 & 20 & 20 \\
+Contradictory split assertions & 0 & 0 & 20 & 20 \\
+Coherent evidence rewrite & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

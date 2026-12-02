@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "configuration.json": "eef9471c64dc80db3b35278f5b38715526e6575e49d5a041e5ae8173fe59dfaa",
+    "cases.jsonl": "15673716ce587caba7224c17d151afde8bdb564f71ec0c3eba2ad6efed1c05f4",
+    "summary.json": "ae42efc50af042b06549401013ebd69ed27834d9dd5d46cc3aa9c0fe2d130a65",
+    "scaling.json": "ce7be0889188f553dd77d33fb37c36b12764a67bc7086fbcdb5c48c3a2abbf54",
+    "analysis.json": "9cd4b405820304adc784206b35c65614f94e26bd495492e1a92684967b13a53c"
+  },
+  "source_policy_summary_sha256": "3a297936ecebc96b71f8523307226615c9714f3f1a5e2edb1969ce2f35703758",
+  "report_generator_sha256": "e8c575b15d502d4f2678f20103177b2be097a4345c0cef76542b0c2b0023653c",
+  "cost_coordinate_tables": {
+    "kather2016_audit_cost_J.dat": "b218ca1e085964c83cccf306cda356299df41fc220040ff5dcda73aac5a4f289",
+    "kather2016_audit_cost_L.dat": "8b4e7c069ea916b38dc8a9900ca5aef43dba745b339aa1c0fac5a6d605e71339",
+    "kather2016_audit_cost_R.dat": "127665c1d780f4f9f75127e09b1414c159d4d6e58b154bb03f20714ff3006242",
+    "kather2016_audit_cost_S.dat": "c205527fb4c29a9bbbc8f3e4594799f1872e3a03391dcd0589e7eed7097e26a8",
+    "sipakmed_audit_cost_J.dat": "5aded0d0d4f50b49c9085f65deacd5cab39c604f8bdbcc62e0d438c044e75af9",
+    "sipakmed_audit_cost_L.dat": "b489cf5021958ed1ee8638c9f54c00fb6c857f8c25a593a51c39bc905daca1f2",
+    "sipakmed_audit_cost_R.dat": "c524f7b85df21fa58db3e286a28ca7a3b380b1c16cf458492271a7a10279c40a",
+    "sipakmed_audit_cost_S.dat": "5e691ff2cf9351df6499d3db123ce506ac316af09f5b422de96723bbce4324ba"
+  },
+  "figure_sources": {
+    "audit_architecture": "3f4b12426ad57b990e889261d9416f14b05f34592d0fdbeeb2cc19a10f9f2da6",
+    "audit_costs": "1e0a36fbd7578456bec2f136f2ab09c5bca00a6be82e63c57b26a86f5829bde0"
+  }
+}

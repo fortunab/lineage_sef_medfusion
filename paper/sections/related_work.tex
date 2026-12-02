@@ -1,0 +1,18 @@
+\section{Related Work and Key Notions}
+\label{sec:related}
+\subsection{Provenance in Machine Learning and Scientific Workflows}
+Provenance records the entities and activities involved in producing an output. In an ML pipeline, these include data versions, transformations, checkpoints, and executions. ML Metadata organizes artifacts, executions, and their relationships for lineage queries~\cite{mlmd}. Schlegel and Sattler's MLflow2PROV connects MLflow and Git activities through a PROV-compliant model~\cite{schlegel2025}. Our evaluation builds on this artifact-level view and examines inconsistent prediction exports.
+
+Workflow systems also address packaging and exchange. CWLProv combines workflow execution records, provenance, and research objects~\cite{khan2019}. Workflow Run RO-Crate describes executions and their associated inputs, outputs, and software at different granularities~\cite{leo2024}. Here we use a smaller prediction-audit packet to compare checks applied after capture, when the exported records or supplied bytes may be inconsistent.
+
+\subsection{Validation, Lineage, and Artifact Identity}
+RDF represents statements as subject--predicate--object triples~\cite{rdf2014}; a knowledge graph connects such statements through shared identifiers. An ontology supplies the vocabulary. PROV-O contributes relations such as \texttt{wasGeneratedBy}, \texttt{wasDerivedFrom}, and \texttt{used}~\cite{prov2013}. These relations describe the recorded account of an execution. The separate PROV Constraints recommendation specifies further conditions for a consistent provenance history~\cite{provconstraints2013}. Our implementation uses selected application checks and does not implement that complete validity procedure.
+
+SHACL tests constraints on targeted graph nodes, including cardinality, datatype, and value range~\cite{shacl2017}. SPARQL supports joins, aggregation, and absence queries over the graph~\cite{sparql2013}. A coverage check therefore needs an explicit set of expected predictions: deleting a prediction node can remove it from a shape's target set. Likewise, a SHA-256 digest supports comparison with supplied bytes; its presence in a record does not verify those bytes or authenticate the writer.
+
+Provenance-based error screening predates this study. Schelter et al. use materialized artifacts and record-level provenance to inspect ML data preparation, including train/test isolation~\cite{schelter2024}. Our scope is narrower and later in the pipeline: exported image predictions, their calibration decisions, and the evidence retained for audit. The JSON contract baseline is important here because relational joins and digest checks can be implemented without RDF.
+
+\subsection{Prediction Monitoring and Image-Level Evidence}
+Maximum softmax probability and entropy provide inexpensive uncertainty signals; confidence-based error detection and probability calibration have established baselines~\cite{hendrycks2017,guo2017}. Threshold calibration for an alarm is a different operation from calibrating class probabilities. Adversarial detection also requires a declared attack model. Carlini and Wagner show that properties used by proposed detectors can fail under attacks tailored to them~\cite{carlini2017}. We retain a poorly performing gradient--confidence rule to examine whether its decisions remain traceable, without presenting the rule as a defense.
+
+The unit of prediction limits the evidence. Kather 2016 labels colorectal tissue tiles, whereas SIPaKMeD labels cropped cervical cells~\cite{kather2016,katherdata2016,plissiti2018}. Our audit retains that image-level granularity and the declared source grouping.

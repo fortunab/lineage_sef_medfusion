@@ -1,0 +1,8 @@
+\begin{abstract}
+Prediction records can satisfy field-level constraints while referring to the wrong checkpoint or calibration, omitting expected events, or retaining altered artifacts. We evaluate which evidence exposes these inconsistencies in histology and cytology prediction exports. We compare four configurations: local JSONL validation, RDF schema validation, and JSON and RDF implementations of an audit contract with identical capture evidence. The workload reuses recorded predictions from Kather 2016 and SIPaKMeD. We apply 15 controlled interventions to 20 export batches and retain 40 valid controls, including changed initialization seeds with updated bindings. Local checks reject \AuditLocalRejected{} of \AuditChanged{} changed packets; both full contracts reject \AuditFullRejected{}. A coherent rewrite of predictions and their captured evidence remains undetected. RDF adds no rejection coverage over the equally informed JSON implementation and incurs greater local processing cost. The original gradient--confidence monitor also remains ineffective against the reported PGD attacks. The artifact makes these outcomes traceable through recorded keys, artifact digests, queries, and incident reports. Its evidence supports consistency auditing, with explicit limits on authenticity and prediction correctness.
+\ifdefined\AINATemplate
+\keywords{prediction provenance, audit, RDF, SHACL, histology, cytology}
+\else
+\keywords{prediction provenance \and audit \and RDF \and SHACL \and histology \and cytology}
+\fi
+\end{abstract}

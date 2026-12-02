@@ -1,0 +1,7 @@
+PREFIX a: <urn:sef:audit:>
+
+SELECT ?key ?field WHERE {
+ VALUES ?field { a:run_id a:dataset a:seed a:model_sha256 a:calibration_sha256 }
+ ?o a a:Observation; a:key ?key; ?field ?actual .
+ a:contract ?field ?expected . FILTER (?actual != ?expected)
+}

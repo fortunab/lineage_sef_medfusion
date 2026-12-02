@@ -1,0 +1,84 @@
+{
+  "revision": "Prediction-lineage audit, 2 December 2026",
+  "article_rewritten": true,
+  "native_tikz_figures": 6,
+  "main_article_figures": [
+    "audit_architecture",
+    "audit_costs"
+  ],
+  "cost_coordinates_equal_raw_medians_and_quartiles": true,
+  "visual_review": {
+    "review_date": "2026-12-02",
+    "article_pages_rendered_and_inspected": 24,
+    "primary_standalone_figures_inspected": 2,
+    "clipping_or_overlap": false,
+    "shared_legend_outside_cost_curves": true,
+    "all_three_objectives_together": true
+  },
+  "pdf_checks": {
+    "main.pdf": {
+      "pages": 12,
+      "font_count": 22,
+      "all_fonts_embedded": true,
+      "type3_fonts": 0,
+      "raster_images": 0,
+      "sha256": "7b194245f7bc8a590326eb35d81edb92a641a20bf58f7c90206aec3cf620d9f8"
+    },
+    "main_aina.pdf": {
+      "pages": 12,
+      "font_count": 21,
+      "all_fonts_embedded": true,
+      "type3_fonts": 0,
+      "raster_images": 0,
+      "sha256": "37be37ba415d871b2e7381701937ea6c87f0ab2ef8bb10fd67ce48b84a85617e"
+    },
+    "figures/architecture.pdf": {
+      "pages": 1,
+      "font_count": 2,
+      "all_fonts_embedded": true,
+      "type3_fonts": 0,
+      "raster_images": 0,
+      "sha256": "dc8884039c336b07240d3efd85cfe1e6eb0aabb0a9a5fac0cc180edff11117a8"
+    },
+    "figures/audit_architecture.pdf": {
+      "pages": 1,
+      "font_count": 1,
+      "all_fonts_embedded": true,
+      "type3_fonts": 0,
+      "raster_images": 0,
+      "sha256": "c6b28e8fa6aca0531dc80c58a84c447b3191c89acb387e4b69349baffdb14aba"
+    },
+    "figures/audit_costs.pdf": {
+      "pages": 1,
+      "font_count": 5,
+      "all_fonts_embedded": true,
+      "type3_fonts": 0,
+      "raster_images": 0,
+      "sha256": "86d8d76c914d7d2a5bb1c44ce925cc9b10df30ad164f1c7643322f4f84f268ae"
+    },
+    "figures/roc.pdf": {
+      "pages": 1,
+      "font_count": 5,
+      "all_fonts_embedded": true,
+      "type3_fonts": 0,
+      "raster_images": 0,
+      "sha256": "5f3b9d3df278bf9bdf9c0057786861d96b3adb27018a1b02e96337b3e7ddd272"
+    },
+    "figures/signals.pdf": {
+      "pages": 1,
+      "font_count": 5,
+      "all_fonts_embedded": true,
+      "type3_fonts": 0,
+      "raster_images": 0,
+      "sha256": "c310cfb7c089c08e0145de7111ec741b1ce86567ff876c90a766fee206d72616"
+    },
+    "figures/learning.pdf": {
+      "pages": 1,
+      "font_count": 4,
+      "all_fonts_embedded": true,
+      "type3_fonts": 0,
+      "raster_images": 0,
+      "sha256": "3a9af19b434976a40d6db5d56e0ad496cfa08d01f288f7ba61b808f3520818d2"
+    }
+  }
+}

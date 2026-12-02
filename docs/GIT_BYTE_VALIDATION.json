@@ -1,0 +1,11 @@
+{
+  "staged_bytes_preserved_with_autocrlf_true": true,
+  "checkout_bytes_preserved_with_autocrlf_true_and_false": true,
+  "source_diff_not_disabled": true,
+  "sample_files": [
+    "src/sef_medfusion/audit.py",
+    "docs/AUDIT_PROTOCOL.md",
+    "results/kather2016/seed_17/calibration.json",
+    ".gitattributes"
+  ]
+}

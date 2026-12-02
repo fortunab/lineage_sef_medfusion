@@ -1,0 +1,9 @@
+PREFIX a: <urn:sef:audit:>
+
+SELECT ?key WHERE {
+ ?o a a:Observation; a:key ?key; a:gradient_norm ?g; a:confidence ?c; a:score ?s .
+ a:contract a:gradient_scale ?scale; a:alpha ?alpha .
+ BIND(IF(?g / ?scale < 1, ?g / ?scale, 1) AS ?ng)
+ BIND(?alpha * ?ng + (1 - ?alpha) * (1 - ?c) AS ?expected)
+ FILTER (ABS(?s - ?expected) > 0.000002)
+}

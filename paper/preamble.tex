@@ -1,0 +1,27 @@
+\ifdefined\AINATemplate
+\documentclass{svproc}
+\providecommand{\orcidID}[1]{}
+\else
+\documentclass[runningheads]{llncs}
+\fi
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,amsmath,amssymb,booktabs}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{rm}
+\input{generated/numbers}
+\input{generated/audit_numbers}
+
+
+% TikZ is the default figure renderer. Set true to use the supplied PDFs,
+% which are compiled from the same TikZ sources.
+\input{figures/tikz-settings}
+\newif\ifcachedfigures
+\cachedfiguresfalse
+\newcommand{\paperfigure}[1]{%
+  \ifcachedfigures
+    \includegraphics[width=\textwidth]{figures/#1.pdf}%
+  \else
+    \input{figures/#1}%
+  \fi
+}

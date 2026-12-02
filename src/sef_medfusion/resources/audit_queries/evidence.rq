@@ -1,0 +1,20 @@
+PREFIX a: <urn:sef:audit:>
+
+SELECT ?key ?field WHERE {
+ {
+  ?o a a:Observation; a:key ?key; a:source_file_sha256 ?actual .
+  BIND(IRI(CONCAT("urn:sef:audit:reference/", SHA256(STR(?key)))) AS ?r)
+  ?r a:source_file_sha256 ?expected . FILTER (?actual != ?expected)
+  BIND(a:source_file_sha256 AS ?field)
+ } UNION {
+  ?o a a:Observation; a:key ?key; a:input_sha256 ?actual .
+  BIND(IRI(CONCAT("urn:sef:audit:reference/", SHA256(STR(?key)))) AS ?r)
+  ?r a:input_sha256 ?expected . FILTER (?actual != ?expected)
+  BIND(a:input_sha256 AS ?field)
+ } UNION {
+  ?o a a:Observation; a:key ?key; a:predicted_class ?actual .
+  BIND(IRI(CONCAT("urn:sef:audit:reference/", SHA256(STR(?key)))) AS ?r)
+  ?r a:predicted_class ?expected . FILTER (?actual != ?expected)
+  BIND(a:predicted_class AS ?field)
+ }
+}

@@ -1,0 +1,38 @@
+\section{Results}
+\label{sec:results}
+\subsection{Isolation Policies on the Original Manifests}
+\input{generated/source_policy_table}
+Table~\ref{tab:source-policy} compares the original source memberships under different grouping policies. The Kather filename policy finds \KFamilyGroups{} families, of which \KFamilyOverlap{} span partitions; \KFamilyUnmatched{} filenames are unmatched. SIPaKMeD's \SClusterGroups{} source clusters have \SClusterOverlap{} cross-partition overlaps. Python and SPARQL return the same group sets.
+
+This changes the interpretation of a passing audit. Kather's primary capture meets its declared tile-level contract, while a filename-family isolation requirement exposes reuse across partitions. That reuse supports a narrower reading of the tile-level accuracy, without establishing patient identities or a causal generalization effect. The policy and grouping unit must accompany the verdict.
+
+\subsection{Coverage and Diagnostic Evidence}
+\input{generated/audit_coverage_table}
+Local JSONL and RDF schema checks reject \AuditLocalRejected{} of the \AuditChanged{} changed packets. Their findings concern the missing model digest, confidence outside its range, and duplicated prediction key. The remaining records can satisfy field-level constraints while violating the capture contract. J and R reject \AuditFullRejected{} changed packets, with identical verdicts across all \AuditTotalPackets{} packets. All \AuditControls{} valid controls are accepted, including the seed-29 replacement captures. For the rejected incidents, the full contracts identify the injected key or artifact in \AuditLocalized{} cases.
+
+Two incidents illustrate what the extra evidence contributes. Removing an unflagged event leaves the flag count unchanged and removes that observation from the SHACL target set. The expected-key query still finds the missing prediction. Replacing a record's calibration digest with a valid seed-29 digest also preserves its datatype and syntax. The run-binding join identifies the affected key and the calibration field that disagrees with the seed-17 capture. Neither incident requires a novel uncertainty score.
+
+Altered checkpoint and calibration bytes are rejected only when the byte check is enabled. A digest string in a structurally valid record is insufficient. Similarly, the split intervention is found through contradictory source-membership assertions. This is a test of the exported assertions; it does not demonstrate that a naturally occurring training-data leak was discovered.
+
+The coherent rewrite is accepted in all \AuditBlindCases{} cases. Its modified class agrees with the rewritten probability evidence and ledger, and its updated digests match the supplied bytes. The result exposes the trust boundary of this audit. An independent execution witness, authenticated capture, or model replay would provide evidence absent from the packet.
+
+\subsection{Representation and Audit Cost}
+\input{generated/audit_cost_table}
+Figure~\ref{fig:audit-costs} reports cost as the number of observations grows. The packet also includes the complete source-membership context, so even a 32-record export has a dataset-wide component. Table~\ref{tab:audit-cost} gives full-export latency and measured components. Serialization times and metadata sizes are retained separately in the artifact.
+
+\begin{figure}[t]
+\centering
+\paperfigure{audit_costs}
+\caption{Representation construction plus audit, in milliseconds on logarithmic axes. Points are medians of three repetitions after a warm-up. Image preparation, inference, and disk reading are excluded; J/R include artifact hashing. L: JSONL local; S: RDF schema; J: JSON contract; R: RDF contract.}
+\label{fig:audit-costs}
+\end{figure}
+
+R is slower than J by factors of \KCostRatio{} and \SCostRatio{} at the full Kather and SIPaKMeD exports. These measurements concern RDFLib and PySHACL compared with Python dictionary joins. R rebuilds the graph and checks it for every packet. A persistent store or cached immutable context could change the cost. The results provide no speed or detection advantage for RDF over this equally informed baseline.
+
+\subsection{Traceable Decisions Can Still Be Wrong}
+The reused classifiers achieve clean accuracies of \KAcc{} and \SAcc{} across three seeds. PGD-$8/255$ reduces these to \KPGDAcc{} and \SPGDAcc{}. The combined monitor detects \KPGDTPR{} and \SPGDTPR{} of successful attacks at clean false-positive rates of \KPGDFPR{} and \SPGDFPR{}. Table~\ref{tab:detectors} retains the complete detector ablation. Confidence-based uncertainty has a higher mean AUROC than the combination on both datasets.
+
+\input{generated/detector_table}
+AUROC includes all clean and perturbed test images; successful-attack detection uses only perturbations that turn an initially correct prediction into an error. Values below 0.5 describe the unfavorable direction of the declared score, rather than proving that the inputs contain no discriminative signal. A pseudo-label gradient can be small for a confident wrong prediction. This failure is consistent with the broader limitations of adversarial detectors~\cite{carlini2017}; its role here is to delimit what the audit establishes. The accompanying TikZ sources retain the original signal scatter plots.
+
+The valid-control packets contain \AuditWrongAccepted{} benchmark-label errors among \AuditControlPredictions{} recorded predictions, yet pass both full contracts. Ground-truth labels are used only for this retrospective count and are unavailable to the auditor. Acceptance therefore means agreement with the captured evidence, not agreement with the dataset label or a clinical assessment.

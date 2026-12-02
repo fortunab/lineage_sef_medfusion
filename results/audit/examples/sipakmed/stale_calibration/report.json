@@ -1,0 +1,81 @@
+{
+  "dataset": "sipakmed",
+  "trial": 0,
+  "image_ids": [
+    "Parabasal/im_Parabasal/CROPPED/093_26.bmp",
+    "Dyskeratotic/im_Dyskeratotic/CROPPED/141_03.bmp",
+    "Dyskeratotic/im_Dyskeratotic/CROPPED/081_05.bmp",
+    "Parabasal/im_Parabasal/CROPPED/102_03.bmp",
+    "Parabasal/im_Parabasal/CROPPED/011_06.bmp",
+    "Koilocytotic/im_Koilocytotic/CROPPED/006_01.bmp",
+    "Superficial-Intermediate/im_Superficial-Intermediate/CROPPED/057_08.bmp",
+    "Superficial-Intermediate/im_Superficial-Intermediate/CROPPED/115_05.bmp",
+    "Parabasal/im_Parabasal/CROPPED/093_24.bmp",
+    "Koilocytotic/im_Koilocytotic/CROPPED/138_01.bmp",
+    "Superficial-Intermediate/im_Superficial-Intermediate/CROPPED/082_07.bmp",
+    "Parabasal/im_Parabasal/CROPPED/056_05.bmp",
+    "Dyskeratotic/im_Dyskeratotic/CROPPED/026_02.bmp",
+    "Koilocytotic/im_Koilocytotic/CROPPED/119_02.bmp",
+    "Dyskeratotic/im_Dyskeratotic/CROPPED/026_01.bmp",
+    "Parabasal/im_Parabasal/CROPPED/102_06.bmp"
+  ],
+  "mutation": {
+    "family": "stale_calibration",
+    "target": "sipakmed-17-84d0883356f9|Parabasal/im_Parabasal/CROPPED/093_26.bmp|clean",
+    "packet_metadata_sha256": "76263a552854951a897f89b2f47a3ce34e7da51d67086813dfebaa91f04d26ff"
+  },
+  "methods": {
+    "S": {
+      "rejected": false,
+      "issues": [],
+      "triples": 610,
+      "representation_seconds": 0.025008399999933317,
+      "audit_seconds": 0.07974579999972775,
+      "hash_seconds": 0.0,
+      "total_seconds": 0.10475419999966107,
+      "target_localized": false
+    },
+    "J": {
+      "rejected": true,
+      "issues": [
+        {
+          "code": "run_binding",
+          "target": "sipakmed-17-84d0883356f9|Parabasal/im_Parabasal/CROPPED/093_26.bmp|clean",
+          "field": "calibration_sha256"
+        }
+      ],
+      "metadata_bytes": 590062,
+      "representation_seconds": 0.01376330000039161,
+      "audit_seconds": 0.006192199999532022,
+      "hash_seconds": 0.0009106000006795512,
+      "total_seconds": 0.01995549999992363,
+      "target_localized": true
+    },
+    "R": {
+      "rejected": true,
+      "issues": [
+        {
+          "code": "run_binding",
+          "target": "sipakmed-17-84d0883356f9|Parabasal/im_Parabasal/CROPPED/093_26.bmp|clean",
+          "field": "calibration_sha256"
+        }
+      ],
+      "triples": 17057,
+      "representation_seconds": 0.5724624000004042,
+      "audit_seconds": 1.265070299999934,
+      "hash_seconds": 0.0009018000000651227,
+      "total_seconds": 1.837532700000338,
+      "target_localized": true
+    },
+    "L": {
+      "rejected": false,
+      "issues": [],
+      "metadata_bytes": 20303,
+      "representation_seconds": 0.000430199999755132,
+      "audit_seconds": 0.00042070000017702114,
+      "hash_seconds": 0.0,
+      "total_seconds": 0.0008508999999321532,
+      "target_localized": false
+    }
+  }
+}

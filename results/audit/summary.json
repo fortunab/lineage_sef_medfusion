@@ -1,0 +1,471 @@
+{
+  "pilot": false,
+  "packets": 340,
+  "families": {
+    "valid_seed17": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 1.075950000085868
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 75.01855000009527
+        },
+        "J": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 20.333900000423455
+        },
+        "R": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 1808.0211500000587
+        }
+      }
+    },
+    "valid_seed29": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 1.0091000003740191
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 81.33064999992712
+        },
+        "J": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 21.169000000099913
+        },
+        "R": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 1841.9490999999653
+        }
+      }
+    },
+    "missing_model": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 0.9934999998222338
+        },
+        "S": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 89.96989999968719
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 20.492250000188506
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1812.646699999732
+        }
+      }
+    },
+    "confidence_range": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1.0624000001371314
+        },
+        "S": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 71.06615000020611
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 20.041000000219356
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1922.913349999817
+        }
+      }
+    },
+    "duplicate_event": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1.0006500001509266
+        },
+        "S": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 77.91575000010198
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 21.42530000037368
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1926.2691500002802
+        }
+      }
+    },
+    "lost_event": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 0.9930000001077133
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 76.18520000005446
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 19.721799999842915
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1744.4986499999686
+        }
+      }
+    },
+    "stale_model": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 0.9188999997604697
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 77.67169999988255
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 19.421799999690847
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1884.3305500004135
+        }
+      }
+    },
+    "stale_calibration": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 0.9555499996167782
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 83.81844999985333
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 20.730099999582308
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1885.15869999992
+        }
+      }
+    },
+    "source_rebinding": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 0.9221000004799862
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 73.43429999991713
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 20.046149999870977
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1752.1324999997887
+        }
+      }
+    },
+    "input_rebinding": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 0.8729000001039822
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 72.26104999972449
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 19.65474999997241
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1828.2062500002212
+        }
+      }
+    },
+    "class_payload": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 0.8998500002235232
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 72.96729999961826
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 19.406949999392964
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1757.0009500000197
+        }
+      }
+    },
+    "score_rule": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 1.0973999997077044
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 76.98275000029753
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 21.070399999643996
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1778.154799999811
+        }
+      }
+    },
+    "flag_rule": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 0.9792499995455728
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 74.01870000012423
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 19.930250000015803
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1863.4587999999894
+        }
+      }
+    },
+    "checkpoint_bytes": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 0.8944000005612907
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 76.38330000008864
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 19.444099999873288
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1775.3847500002848
+        }
+      }
+    },
+    "calibration_bytes": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 0.9120499998971354
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 81.08020000008764
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 20.30434999960562
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1815.4992999998285
+        }
+      }
+    },
+    "split_overlap": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 1.0193500002060318
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 76.06845000009343
+        },
+        "J": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 19.93945000003805
+        },
+        "R": {
+          "rejected": 20,
+          "localized": 20,
+          "median_ms": 1775.48650000017
+        }
+      }
+    },
+    "coherent_rewrite": {
+      "packets": 20,
+      "methods": {
+        "L": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 0.9712500004752656
+        },
+        "S": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 77.68194999971456
+        },
+        "J": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 19.42640000015672
+        },
+        "R": {
+          "rejected": 0,
+          "localized": 0,
+          "median_ms": 1850.5266500001198
+        }
+      }
+    }
+  },
+  "controls": {},
+  "datasets": {
+    "kather2016": {
+      "L": {
+        "control_false_alarms": 0,
+        "changed_packets_rejected": 30
+      },
+      "S": {
+        "control_false_alarms": 0,
+        "changed_packets_rejected": 30
+      },
+      "J": {
+        "control_false_alarms": 0,
+        "changed_packets_rejected": 140
+      },
+      "R": {
+        "control_false_alarms": 0,
+        "changed_packets_rejected": 140
+      }
+    },
+    "sipakmed": {
+      "L": {
+        "control_false_alarms": 0,
+        "changed_packets_rejected": 30
+      },
+      "S": {
+        "control_false_alarms": 0,
+        "changed_packets_rejected": 30
+      },
+      "J": {
+        "control_false_alarms": 0,
+        "changed_packets_rejected": 140
+      },
+      "R": {
+        "control_false_alarms": 0,
+        "changed_packets_rejected": 140
+      }
+    }
+  },
+  "full_contracts_agree": true
+}

@@ -1,0 +1,31 @@
+% Generated from recorded probabilities; legend values are AUROC.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\begin{axis}[sef unit axis,anchor=south west,at={(1.15cm,1.05cm)},width=4.7cm,height=4.15cm,
+  xlabel={False-positive rate},ylabel={True-positive rate}]
+\addplot[sefOrange,line width=0.8pt,no marks] table[x=fpr,y=tpr] {figures/data/kather2016_roc_uncertainty.dat};
+\addlegendentry{uncertainty (0.36)}
+\addplot[sefPurple,line width=0.8pt,no marks] table[x=fpr,y=tpr] {figures/data/kather2016_roc_entropy.dat};
+\addlegendentry{entropy (0.36)}
+\addplot[sefGreen,line width=0.8pt,no marks] table[x=fpr,y=tpr] {figures/data/kather2016_roc_gradient.dat};
+\addlegendentry{gradient (0.31)}
+\addplot[sefBlue,line width=0.8pt,no marks] table[x=fpr,y=tpr] {figures/data/kather2016_roc_combined.dat};
+\addlegendentry{combined (0.34)}
+\addplot[black!50,densely dotted,line width=0.5pt,forget plot] coordinates {(0,0) (1,1)};
+\end{axis}
+\begin{axis}[sef unit axis,anchor=south west,at={(7.25cm,1.05cm)},width=4.7cm,height=4.15cm,
+  xlabel={False-positive rate},ylabel={True-positive rate}]
+\addplot[sefOrange,line width=0.8pt,no marks] table[x=fpr,y=tpr] {figures/data/sipakmed_roc_uncertainty.dat};
+\addlegendentry{uncertainty (0.41)}
+\addplot[sefPurple,line width=0.8pt,no marks] table[x=fpr,y=tpr] {figures/data/sipakmed_roc_entropy.dat};
+\addlegendentry{entropy (0.40)}
+\addplot[sefGreen,line width=0.8pt,no marks] table[x=fpr,y=tpr] {figures/data/sipakmed_roc_gradient.dat};
+\addlegendentry{gradient (0.38)}
+\addplot[sefBlue,line width=0.8pt,no marks] table[x=fpr,y=tpr] {figures/data/sipakmed_roc_combined.dat};
+\addlegendentry{combined (0.40)}
+\addplot[black!50,densely dotted,line width=0.5pt,forget plot] coordinates {(0,0) (1,1)};
+\end{axis}
+\node[anchor=south,font=\fontsize{9.4}{11}\selectfont] at (3.5,5.4500) {Kather 2016};
+\node[anchor=south,font=\fontsize{9.4}{11}\selectfont] at (9.6,5.4500) {SIPaKMeD};
+\pgfresetboundingbox
+\path[use as bounding box] (0,0) rectangle (12.2,6.1642);
+\end{tikzpicture}

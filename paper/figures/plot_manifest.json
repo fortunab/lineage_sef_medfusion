@@ -1,0 +1,145 @@
+{
+  "format": "TikZ/PGFPlots",
+  "seed": 17,
+  "scatter_subsampled": false,
+  "roc_smoothed": false,
+  "float_format": "17 significant digits",
+  "datasets": {
+    "kather2016": {
+      "input_sha256": {
+        "clean": "411dc5dddc0920d6448fa45741854bb1ebad77f321ae704b8b03afe669a3b28c",
+        "pgd20_08": "e56f4e8548bc764a5a4dacfff1f91788dcaf7d6eecde956006bc84bc324ac923"
+      },
+      "clean_points": 1000,
+      "pgd_points": 1000,
+      "roc": {
+        "uncertainty": {
+          "coordinates": 748,
+          "auroc": 0.3630705000000001,
+          "table_sha256": "199a6358f4cd7dbbb799b235a89696313c3a738b95797fcf32ea71f9917fa967"
+        },
+        "entropy": {
+          "coordinates": 770,
+          "auroc": 0.359012,
+          "table_sha256": "b4e33f0dd402a84cb665db86fcd4dc94caa436c9946723cea89118be293cdfc8"
+        },
+        "gradient": {
+          "coordinates": 850,
+          "auroc": 0.31236200000000003,
+          "table_sha256": "f54cf3d0f2fd00fb624d575586c9b4df72f9157649260856cb694edc3cab1e74"
+        },
+        "combined": {
+          "coordinates": 814,
+          "auroc": 0.336872,
+          "table_sha256": "46107e2ec49b2da2831ada4dfe50f6424f61285cde75e74af6d43112dcebb346"
+        }
+      },
+      "learning": {
+        "8": {
+          "epochs": 25,
+          "table_sha256": "55eac1f7a6780b19740fd595d350f568a048613d6b51fc8e0f19783331f8cb08",
+          "input_sha256": [
+            "110ff449ba55a8e728fc4fe2c5cc94083608aa7cf493feff0801607dc0b42052",
+            "449bc36b450c805d084ea75fe3d2d959177638d33746927252912a83c11fb502",
+            "1e4b6487dff355c89a5aef37b2ff54d8230cbdb726e67cd6cb0486210ce70ecf"
+          ]
+        },
+        "16": {
+          "epochs": 25,
+          "table_sha256": "da4a9175f0b1b0f1a3d39899db85f545b54b56033edb2a5b72cff387d856a0fc",
+          "input_sha256": [
+            "9f180c47e4e753903d2598aee11d41b9c5576300c2e50c595ddd3feed182be0a",
+            "eef4388762be5a40c611da69dfe5f9958c677ad8a8e372d78cdb8eccd1a32c81",
+            "c4a3a193d4d309a9f0f0440ee9b710852054328b1b9a7aae30c1e7afc7f2914d"
+          ]
+        },
+        "32": {
+          "epochs": 25,
+          "table_sha256": "3d7cbb25756076dbab2a62880bd8872d4bf0f320b644b37d96c81df6daf89667",
+          "input_sha256": [
+            "6e09623e9fa1cb441e0f6ebd82c74b114774829660b2668e2a3176daffd1c161",
+            "9c5b5bb28ac6cd0f8c8bf2a44589e88ef0772adef136861b01c1f7ebb36f9f80",
+            "eb8f620845433bec3a0b775cc9f6404f88bf895c851b4e1b21b8d60a52477353"
+          ]
+        }
+      },
+      "scatter_tables": {
+        "clean": "43cc0ca403e86ff67ace6be5d6f3bc14c45f1ea7c9f3c5d118f77eb337c0b63c",
+        "pgd20_08": "09d1c89e5461e9ecfbf9efc83e7a4db28c4fdcb6060ebb4566fbae06d0896c0e"
+      },
+      "flag_boundary": {
+        "slope": 1.0,
+        "intercept": 0.10887384414672852,
+        "calibration_sha256": "c9db5d81102d6cad8439db104d6cc0518e2972c60f5084a0f46208e5c2cf5239"
+      }
+    },
+    "sipakmed": {
+      "input_sha256": {
+        "clean": "36294d376420284c3c19b2d05a7273def884813bc2d7bbe31a341842e0f63820",
+        "pgd20_08": "52b61ea0bf0c14a5b237615834cd528ff3debeade2ba7bff15726673ee6e79e3"
+      },
+      "clean_points": 861,
+      "pgd_points": 861,
+      "roc": {
+        "uncertainty": {
+          "coordinates": 811,
+          "auroc": 0.41355364275394874,
+          "table_sha256": "c7c8806676cdbd7978969723b0f7c775a763b2237e3b2ea97f2ca4b8ca92e95d"
+        },
+        "entropy": {
+          "coordinates": 770,
+          "auroc": 0.39926023949139444,
+          "table_sha256": "e898f9cc2f40847cbd0d77f26f019133763b9815cce734ebbf2284ec73bd1081"
+        },
+        "gradient": {
+          "coordinates": 796,
+          "auroc": 0.3800162142985293,
+          "table_sha256": "ef2ba03c083e449721bb99abd7561ddc2d6ddbc6332e8dcb60dd2b06b4c4842b"
+        },
+        "combined": {
+          "coordinates": 786,
+          "auroc": 0.39959747531770984,
+          "table_sha256": "92a0aa992c3b22dec14fde30da06cf57a6a02c10ee048a7e86e2bc4bb4c70f8b"
+        }
+      },
+      "learning": {
+        "8": {
+          "epochs": 25,
+          "table_sha256": "17ffa5af681d34ef021cd90d7774c4296baca4cc4b7fbb66bea6b08794fd38b5",
+          "input_sha256": [
+            "75fa34a7f7bd35f274551c79ac8ccff44364bc8c4b0fb1d59a624fabb222b673",
+            "49ef6379c7e350c4cd344bdba281be564d411585f44e6673a567e6fb0a1a2173",
+            "d02320b1f5deb9aa1c665105f5ed5b56c76e11a041c24aedd36a41ef6e212196"
+          ]
+        },
+        "16": {
+          "epochs": 25,
+          "table_sha256": "8631c77e47f6401bdf675a69b6469c8063c0106148fba1b3c26cf7184ec331b5",
+          "input_sha256": [
+            "89c828966ae6fcdeda0b6439ded1736fa2df1835039d968a3f24a6b02c5b9bc7",
+            "800853006c82cb30697916434ff9740c54860d33a5a1cf16bbe81773a106a81f",
+            "fa81b8793246e815c6253737afd5a090c90798312a7226a64885af1dc64846f1"
+          ]
+        },
+        "32": {
+          "epochs": 25,
+          "table_sha256": "15ff7fa19f10515d363c327d1da6c8e02f685eefea449f0d39a0f227e2480c60",
+          "input_sha256": [
+            "7d5575bed0eda0d59986f83a1f7484dc486332e9cfaefda1daa24bf72cab5766",
+            "01c34183b852f480d4847f6b8dce7e006c6c5a15a9da913bc73aa5d37116455a",
+            "163da87fb5a4286034ad2bbd5200f79893acd72c1c4ebe1afa72a408ecf933b7"
+          ]
+        }
+      },
+      "scatter_tables": {
+        "clean": "fe680822037859b6fe8ba7ef4500428f1dcfde6b39c6ea20cc00b8c0d11a2be4",
+        "pgd20_08": "575bee376461490aacb1e2d6f33880904867d643837259aee9bb625ba40dad9d"
+      },
+      "flag_boundary": {
+        "slope": 1.0,
+        "intercept": 0.05662822723388672,
+        "calibration_sha256": "f53082ceec0cca3190cd1e6b118c0e5f58d41aa531734793c9e156acea914cd9"
+      }
+    }
+  }
+}

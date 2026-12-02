@@ -1,0 +1,5 @@
+PREFIX a: <urn:sef:audit:>
+
+SELECT ?source WHERE {
+ ?m a a:Membership; a:source_file_sha256 ?source; a:split ?split .
+} GROUP BY ?source HAVING (COUNT(DISTINCT ?split) > 1)

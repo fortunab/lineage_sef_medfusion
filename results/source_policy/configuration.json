@@ -1,0 +1,6 @@
+{
+  "protocol_sha256": "6358c52ca44379d182782880a4b8581c7403f2ed2ac7f8ea45a6f915a48d25f8",
+  "code_sha256": "80c6d9fd94ee480a509185e48ebe7da2575dae48f3e7d341d6b149925f98f229",
+  "kather_family_regex": "CRC-Prim-HE-[0-9]+",
+  "patient_ids_verified": false
+}

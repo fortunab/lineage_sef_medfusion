@@ -1,0 +1,6 @@
+PREFIX a: <urn:sef:audit:>
+
+SELECT ?key WHERE {
+ ?o a a:Observation; a:key ?key; a:score ?s; a:flagged ?flag .
+ a:contract a:threshold ?threshold . FILTER (?flag != (?s > ?threshold))
+}

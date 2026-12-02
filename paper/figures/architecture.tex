@@ -1,0 +1,23 @@
+% Editable native TikZ diagram; no external graphics.
+\begin{tikzpicture}[x=1cm,y=1cm,
+  stage/.style={draw=sefBlue,fill=sefPale,line width=0.6pt,
+    rounded corners=2pt,align=center,inner sep=2pt,
+    minimum height=1.65cm,font=\fontsize{7.2}{8.8}\selectfont},
+  flow/.style={-{Stealth[length=3pt,width=3pt]},line width=0.65pt}]
+\node[stage,text width=2.05cm] (images) at (1.2,2.7)
+  {Public images\\fixed splits\\source hashes};
+\node[stage,text width=2.45cm] (models) at (4.0,2.7)
+  {Compact CNN pool\\train-only proxy\\classification};
+\node[stage,text width=2.45cm] (monitor) at (7.0,2.7)
+  {Gradient +\\confidence score\\review flags};
+\node[stage,text width=3.15cm] (graph) at (10.4,2.7)
+  {RDF / PROV-O\\SHACL validation\\events + monitor};
+\draw[flow] (images.east) -- (models.west);
+\draw[flow] (models.east) -- (monitor.west);
+\draw[flow] (monitor.east) -- (graph.west);
+\node[align=center,text=black!65,font=\fontsize{7.5}{9}\selectfont]
+  at (6.1,0.9) {External TNM records retain their source.\\
+    Image classes do not determine a TNM stage.};
+\pgfresetboundingbox
+\path[use as bounding box] (0,0) rectangle (12.2,4.5096);
+\end{tikzpicture}

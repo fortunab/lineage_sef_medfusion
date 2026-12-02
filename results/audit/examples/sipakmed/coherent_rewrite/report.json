@@ -1,0 +1,70 @@
+{
+  "dataset": "sipakmed",
+  "trial": 0,
+  "image_ids": [
+    "Parabasal/im_Parabasal/CROPPED/093_26.bmp",
+    "Dyskeratotic/im_Dyskeratotic/CROPPED/141_03.bmp",
+    "Dyskeratotic/im_Dyskeratotic/CROPPED/081_05.bmp",
+    "Parabasal/im_Parabasal/CROPPED/102_03.bmp",
+    "Parabasal/im_Parabasal/CROPPED/011_06.bmp",
+    "Koilocytotic/im_Koilocytotic/CROPPED/006_01.bmp",
+    "Superficial-Intermediate/im_Superficial-Intermediate/CROPPED/057_08.bmp",
+    "Superficial-Intermediate/im_Superficial-Intermediate/CROPPED/115_05.bmp",
+    "Parabasal/im_Parabasal/CROPPED/093_24.bmp",
+    "Koilocytotic/im_Koilocytotic/CROPPED/138_01.bmp",
+    "Superficial-Intermediate/im_Superficial-Intermediate/CROPPED/082_07.bmp",
+    "Parabasal/im_Parabasal/CROPPED/056_05.bmp",
+    "Dyskeratotic/im_Dyskeratotic/CROPPED/026_02.bmp",
+    "Koilocytotic/im_Koilocytotic/CROPPED/119_02.bmp",
+    "Dyskeratotic/im_Dyskeratotic/CROPPED/026_01.bmp",
+    "Parabasal/im_Parabasal/CROPPED/102_06.bmp"
+  ],
+  "mutation": {
+    "family": "coherent_rewrite",
+    "target": "sipakmed-17-84d0883356f9|Parabasal/im_Parabasal/CROPPED/093_26.bmp|clean",
+    "rewritten_evidence": "clean_signals",
+    "packet_metadata_sha256": "0112ad6ba4b797f408cb5bcd9d95b96c9aec3ebdbc7433f7384e5230fbea2281"
+  },
+  "methods": {
+    "J": {
+      "rejected": false,
+      "issues": [],
+      "metadata_bytes": 590068,
+      "representation_seconds": 0.012811900000087917,
+      "audit_seconds": 0.007019900000159396,
+      "hash_seconds": 0.0009259999997084378,
+      "total_seconds": 0.019831800000247313,
+      "target_localized": false
+    },
+    "R": {
+      "rejected": false,
+      "issues": [],
+      "triples": 17057,
+      "representation_seconds": 0.5090645000000222,
+      "audit_seconds": 1.1917794999999387,
+      "hash_seconds": 0.0009001999997053645,
+      "total_seconds": 1.700843999999961,
+      "target_localized": false
+    },
+    "L": {
+      "rejected": false,
+      "issues": [],
+      "metadata_bytes": 20306,
+      "representation_seconds": 0.00044810000053985277,
+      "audit_seconds": 0.00043139999979757704,
+      "hash_seconds": 0.0,
+      "total_seconds": 0.0008795000003374298,
+      "target_localized": false
+    },
+    "S": {
+      "rejected": false,
+      "issues": [],
+      "triples": 610,
+      "representation_seconds": 0.021485199999915494,
+      "audit_seconds": 0.058211600000504404,
+      "hash_seconds": 0.0,
+      "total_seconds": 0.0796968000004199,
+      "target_localized": false
+    }
+  }
+}

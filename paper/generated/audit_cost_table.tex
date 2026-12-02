@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Full exports: 2,000 Kather and 1,722 SIPaKMeD observations. Total is median [Q1, Q3] over three repetitions, in ms. Build is representation construction; hash is included within the audit portion of total.}
+\label{tab:audit-cost}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllrr}
+\toprule
+Dataset & Method & Total ms [Q1, Q3] & Build ms & Hash ms \\
+\midrule
+Kather 2016 & L & 48.1 [48.0, 48.3] & 22.7 & 0.0 \\
+Kather 2016 & S & 4899.4 [4757.9, 5050.9] & 1433.2 & 0.0 \\
+Kather 2016 & J & 108.6 [108.3, 109.7] & 60.2 & 1.4 \\
+Kather 2016 & R & 14293.6 [14292.6, 14570.9] & 2757.7 & 1.4 \\
+SIPaKMeD & L & 48.4 [46.9, 49.1] & 21.6 & 0.0 \\
+SIPaKMeD & S & 4369.9 [4287.2, 4415.9] & 1261.0 & 0.0 \\
+SIPaKMeD & J & 135.9 [115.5, 206.1] & 59.8 & 0.9 \\
+SIPaKMeD & R & 13427.8 [12247.7, 13917.6] & 2324.9 & 0.9 \\
+\bottomrule
+\end{tabular}
+\end{table}

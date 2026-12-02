@@ -1,0 +1,4 @@
+PREFIX a: <urn:sef:audit:>
+
+SELECT ?key WHERE { ?o a a:Observation; a:key ?key }
+GROUP BY ?key HAVING (COUNT(?o) > 1)

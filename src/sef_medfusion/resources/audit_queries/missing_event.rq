@@ -1,0 +1,6 @@
+PREFIX a: <urn:sef:audit:>
+
+SELECT ?key WHERE {
+ ?r a a:Reference; a:key ?key .
+ FILTER NOT EXISTS { ?o a:reference ?r }
+}

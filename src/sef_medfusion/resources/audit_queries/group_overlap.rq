@@ -1,0 +1,6 @@
+PREFIX a: <urn:sef:audit:>
+
+SELECT ?group WHERE {
+ a:contract a:check_groups true .
+ ?m a a:Membership; a:group ?group; a:split ?split .
+} GROUP BY ?group HAVING (COUNT(DISTINCT ?split) > 1)

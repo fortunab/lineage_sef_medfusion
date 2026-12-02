@@ -1,0 +1,25 @@
+\section{Experimental Protocol}
+\label{sec:protocol}
+\subsection{Recorded Prediction Workload}
+\input{generated/data_table}
+The image workload uses Kather 2016, with 5,000 RGB tissue tiles in eight classes, and SIPaKMeD, with 4,049 cropped cells in five classes~\cite{kather2016,katherdata2016,plissiti2018}. Exact original-pixel duplicates are removed before partitioning. The split seed is 2027; training, tuning, calibration, and test partitions are separate. SIPaKMeD keeps class-qualified source clusters disjoint. Kather's primary split is tile-level and may retain slide dependencies. Neither partition establishes verified patient independence.
+
+Predictions come from existing width-8 CNN checkpoints. Three convolutional blocks use $(8,16,32)$ channels, two bias-free $3\times3$ convolutions per block, four-group normalization, ReLU, and max pooling, followed by global average pooling and a linear classifier. Inputs are $64\times64$ RGB values in $[0,1]$. Training uses flips and right-angle rotations, 25 AdamW epochs, batch size 64, learning rate $10^{-3}$, weight decay $10^{-4}$, and cosine decay. Tuning macro F1 selects the epoch; clean calibration sets monitor parameters. No new training is performed for the audit study. Architecture selection is not evaluated as a contribution.
+
+The monitoring case uses untargeted PGD-20 with $\ell_\infty$ budget $8/255$, step size $2/255$, one uniform random start, and projection to the budget and pixel range~\cite{madry2018}. Classification and detector summaries retain seeds 17, 29, and 41. The new audit incidents use seed-17 captures; valid replacement-run controls use actual seed-29 checkpoints, calibrations, and predictions.
+
+A separate audit of the unmodified manifests varies the isolation policy: source-file digest, SIPaKMeD source cluster, or Kather filename family extracted by \texttt{CRC-Prim-HE-[0-9]+}. Python aggregation and a SPARQL group-count query independently identify groups spanning partitions. Filename families are inferred identifiers; this analysis makes no patient-level assumption and involves no retraining.
+
+\subsection{Controlled Export Incidents}
+For each dataset, NumPy seed 20261202 selects ten disjoint batches of 16 source images from the test set. Each image contributes its clean and PGD record, giving 32 observations per batch. These batches are units of export, not independent cohorts. Each of 15 interventions is applied separately to each batch: 300 changed packets in total. Forty controls contain the original seed-17 captures and corresponding seed-29 captures with correctly updated run bindings.
+
+Table~\ref{tab:audit-coverage} names the interventions. The first 14 introduce inconsistencies: missing or duplicate events, invalid fields, incorrect bindings, altered bytes, or contradictory split assertions. Event loss removes an unflagged record, so the number of flagged events remains unchanged. Each mutation preserves the original files and records the changed key or artifact.
+
+The final intervention tests a different boundary. It changes a class label, swaps the corresponding probability entries in a copy of the signal artifact, and updates the ledger, digest, and affected references coherently. The packet has no external signature or independently trusted execution witness. This case is retained in the results because an internally consistent rewrite is part of the system's stated limit.
+
+The protocol and its hash are saved before execution. We report rejection counts by intervention family, control false alarms, and whether a finding names the injected target. The rules and cases are deliberately related; this is a contract-coverage experiment, not an estimate of detection accuracy for naturally occurring incidents. J/R verdict agreement is checked for every packet.
+
+\subsection{Cost Measurements}
+Packet data are loaded into memory before timing. Each method then constructs its representation and audits it; J and R include byte hashing. Original image preparation, inference, and disk reading are excluded. SPARQL queries and shapes are prepared once, and method order rotates by packet ordinal.
+
+For valid exports of 32, 128, 512, and all test records, each method receives one untimed warm-up and three timed repetitions. We report medians and interquartile ranges. JSON encoding is included in its representation cost; RDF graph construction is included in its cost. RDF Turtle serialization is timed separately and excluded from the audit latency. The artifact retains these components and serialized sizes. Runs use one process under Windows 11 on an AMD CPU with Python 3.12.3, RDFLib 7.6.0, and PySHACL 0.40.2. These local measurements do not represent networked service or hospital throughput.
